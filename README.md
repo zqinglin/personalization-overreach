@@ -1,6 +1,6 @@
 <div align="center">
 
-# LLMs Get Lost in Personal Intelligence
+# LLMs Get Lost in Personal Intelligence:
 ### Personalization Overreach in Memory-Augmented Models
 
 **ICLR 2027**
