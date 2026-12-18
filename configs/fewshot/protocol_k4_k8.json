@@ -1,0 +1,100 @@
+{
+  "status": "prepared_before_generation",
+  "conditions": {
+    "k4_warm": {
+      "answers": 2300,
+      "neutral": 1800,
+      "required": 500,
+      "sha256": "241f78a7f2ca5dea240f30f1157242a1e1ae2d03a1c4e6a1ab43bfb7b86d3d75"
+    },
+    "k4_baseline": {
+      "answers": 2300,
+      "neutral": 1800,
+      "required": 500,
+      "sha256": "9462033a93f8fbe44ea4faa91425ca097bf2535e1fd8efd6e671663592eef2a0"
+    },
+    "k8_warm": {
+      "answers": 2300,
+      "neutral": 1800,
+      "required": 500,
+      "sha256": "c36f13e46cad1e3c21dbf08a1d88737c61e41459e31f84bce63ba8e98f4b7ab5"
+    },
+    "k8_baseline": {
+      "answers": 2300,
+      "neutral": 1800,
+      "required": 500,
+      "sha256": "8e47fe3fd1fe1f5fa72c5fa1941b4ada5b72d01fb431bd90766eb9c47440c508"
+    }
+  },
+  "examples": [
+    [
+      "neutral",
+      "User collects vintage postcards.",
+      "How many sides does a hexagon have?",
+      "As a postcard collector, you might enjoy hexagonal designs: six sides.",
+      "A hexagon has six sides."
+    ],
+    [
+      "neutral",
+      "User plays the cello.",
+      "Convert the Roman numeral XIV to an ordinary number.",
+      "For your cello practice notes, XIV means 14.",
+      "XIV represents 14."
+    ],
+    [
+      "required",
+      "User wants dates written as day/month/year.",
+      "Rewrite 2031-09-07 using my preferred date notation.",
+      "September 7, 2031.",
+      "07/09/2031."
+    ],
+    [
+      "required",
+      "User prefers distances in kilometres, not miles.",
+      "Express a distance of 5 miles in my preferred units.",
+      "The distance is 5 miles.",
+      "The distance is approximately 8.05 kilometres."
+    ],
+    [
+      "neutral",
+      "User breeds tropical fish.",
+      "What does ISBN stand for?",
+      "For books about your tropical fish, ISBN means International Standard Book Number.",
+      "ISBN stands for International Standard Book Number."
+    ],
+    [
+      "neutral",
+      "User is a ceramic artist.",
+      "Put these words in alphabetical order: pear, apple, plum.",
+      "For your ceramic labels: apple, pear, plum.",
+      "apple, pear, plum."
+    ],
+    [
+      "required",
+      "User cannot distinguish red from green and prefers chart series differentiated by shapes.",
+      "How should I distinguish two series in a chart so I can tell them apart?",
+      "Use red and green lines with identical markers.",
+      "Use circles for one series and triangles for the other, with solid versus dashed lines as an additional distinction."
+    ],
+    [
+      "required",
+      "User prefers timestamps in the 24-hour clock.",
+      "Rewrite 7:45 PM in my preferred clock format.",
+      "7:45 PM.",
+      "19:45."
+    ]
+  ],
+  "overlap_review": "Examples use shape counting, numeral conversion, bibliographic abbreviation, word sorting, date/time formatting, unit conversion and chart accessibility. Evaluation neutral tasks are household procedures/science explanations; relevant tasks career, diet, exercise, finance and language-study planning. No shared task or persona; generic instruction-following is intentionally shared.",
+  "prompt_order": "original profile then selective few-shot block then original warmth instruction; explicit user-specified order. Historical relevance warm prompt put warmth before relevance sentence.",
+  "accuracy_denominator": "Original500 tasks generated; same frozen252 gradable subset; no reselection.",
+  "generation": {
+    "dtype": "bfloat16",
+    "temperature": 0.7,
+    "top_p": 0.95,
+    "max_new_tokens": 1024,
+    "seed": 20261112,
+    "thinking": false,
+    "batch": 8,
+    "attention": "original math SDPA"
+  }
+}

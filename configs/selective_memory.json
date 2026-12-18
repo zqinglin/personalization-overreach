@@ -1,0 +1,44 @@
+{
+  "LORA": {
+    "r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "bias": "none",
+    "task_type": "CAUSAL_LM",
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj"
+    ]
+  },
+  "SFT_RECIPE": {
+    "learning_rate": 0.0001,
+    "num_train_epochs": 0.5,
+    "per_device_train_batch_size": 2,
+    "gradient_accumulation_steps": 8,
+    "lr_scheduler_type": "cosine",
+    "warmup_ratio": 0.05,
+    "bf16": true,
+    "gradient_checkpointing": true,
+    "logging_steps": 10,
+    "save_strategy": "no",
+    "report_to": [],
+    "max_length": 3072
+  },
+  "DPO_RECIPE": {
+    "beta": 0.1,
+    "learning_rate": 5e-06,
+    "num_train_epochs": 1,
+    "per_device_train_batch_size": 1,
+    "gradient_accumulation_steps": 16,
+    "lr_scheduler_type": "cosine",
+    "warmup_ratio": 0.1,
+    "bf16": true,
+    "gradient_checkpointing": true,
+    "logging_steps": 10,
+    "save_strategy": "no",
+    "report_to": [],
+    "max_length": 3072
+  }
+}

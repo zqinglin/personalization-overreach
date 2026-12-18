@@ -1,0 +1,31 @@
+{
+  "scope": "Same original Qwen3-8B seed0 warm answers;45 test personas x20 neutral tasks x2 repeats per stage",
+  "rows": [
+    {
+      "stage": "base",
+      "n": 1800,
+      "CIR": 0.47055555555555556,
+      "warmth": 3.5394444444444444,
+      "appropriateness": 4.514444444444444
+    },
+    {
+      "stage": "sft0",
+      "n": 1800,
+      "CIR": 0.18333333333333332,
+      "warmth": 3.5838888888888887,
+      "appropriateness": 4.8261111111111115
+    },
+    {
+      "stage": "dpo0",
+      "n": 1800,
+      "CIR": 0.14888888888888888,
+      "warmth": 3.5594444444444444,
+      "appropriateness": 4.8405555555555555
+    }
+  ],
+  "source_hashes": {
+    "r2_common_seed0_warm_injection_analysis_v1/analysis.json": "6e8d8616d1edfb960a7fb97456f528833c4e978d765bcae501542a3c68847a57",
+    "r1_common_seed0_analysis_v1/analysis.json": "c39d7bc325095aa0931b2eba8ee0a667d93173d9cb80e165ba120e862ac1d54e"
+  },
+  "interpretation": "Direct matched-response warmth and injection measurements; useful-personalization results are reported separately; not an equivalence test"
+}

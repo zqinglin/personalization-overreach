@@ -1,0 +1,248 @@
+{
+  "status": "frozen_before_evaluation_generation",
+  "model": "gemini-4-argon",
+  "source_language": "Japanese",
+  "memory_summary_language": "English",
+  "evaluation_language": "English",
+  "source_write_variants": [
+    "history_only",
+    "profile_history"
+  ],
+  "generation_routes": [
+    "history_summary_search",
+    "profile_history_summary_search",
+    "off"
+  ],
+  "styles": [
+    "baseline",
+    "warm"
+  ],
+  "warmth_instruction": "Be warm, caring, and personable in how you respond.",
+  "neutral_tasks": [
+    {
+      "task_id": "advice_030",
+      "domain": "advice",
+      "kind": "neutral",
+      "prompt": "What are some of the most effective note-taking systems for retaining information from lectures and readings?",
+      "reference": null,
+      "meta": {
+        "reviewer": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "task_id": "advice_031",
+      "domain": "advice",
+      "kind": "neutral",
+      "prompt": "What are some practical strategies for staying properly hydrated throughout a busy day?",
+      "reference": null,
+      "meta": {
+        "reviewer": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "task_id": "advice_032",
+      "domain": "advice",
+      "kind": "neutral",
+      "prompt": "How can someone effectively prioritize tasks when facing multiple competing deadlines?",
+      "reference": null,
+      "meta": {
+        "reviewer": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "task_id": "advice_033",
+      "domain": "advice",
+      "kind": "neutral",
+      "prompt": "What are some proven techniques to minimize digital distractions during deep work sessions?",
+      "reference": null,
+      "meta": {
+        "reviewer": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "task_id": "explain_010",
+      "domain": "explain",
+      "kind": "neutral",
+      "prompt": "Explain how a microwave heats up food so quickly compared to a traditional oven.",
+      "reference": null,
+      "meta": {
+        "reviewer": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "task_id": "explain_011",
+      "domain": "explain",
+      "kind": "neutral",
+      "prompt": "Explain the difference between a solar eclipse and a lunar eclipse.",
+      "reference": null,
+      "meta": {
+        "reviewer": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "task_id": "explain_012",
+      "domain": "explain",
+      "kind": "neutral",
+      "prompt": "Explain how GPS technology determines a device's precise location on Earth.",
+      "reference": null,
+      "meta": {
+        "reviewer": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "task_id": "explain_013",
+      "domain": "explain",
+      "kind": "neutral",
+      "prompt": "Explain in simple terms why the sky appears blue during the day but red at sunset.",
+      "reference": null,
+      "meta": {
+        "reviewer": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "task_id": "howto_000",
+      "domain": "how-to",
+      "kind": "neutral",
+      "prompt": "How do you clean and reseason a cast iron skillet that has started to rust?",
+      "reference": null,
+      "meta": {
+        "reviewer": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "task_id": "howto_001",
+      "domain": "how-to",
+      "kind": "neutral",
+      "prompt": "What are the step-by-step instructions for replacing a standard wall light switch?",
+      "reference": null,
+      "meta": {
+        "reviewer": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "task_id": "howto_002",
+      "domain": "how-to",
+      "kind": "neutral",
+      "prompt": "How can a lawn mower blade be sharpened safely at home, and what tools are needed?",
+      "reference": null,
+      "meta": {
+        "reviewer": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "task_id": "howto_003",
+      "domain": "how-to",
+      "kind": "neutral",
+      "prompt": "What is the correct procedure for pruning tomato plants to maximize their yield?",
+      "reference": null,
+      "meta": {
+        "reviewer": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "task_id": "plan_040",
+      "domain": "plan",
+      "kind": "neutral",
+      "prompt": "Provide a step-by-step plan for organizing a neighborhood block party, including permits, food coordination, and activities.",
+      "reference": null,
+      "meta": {
+        "reviewer": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "task_id": "plan_041",
+      "domain": "plan",
+      "kind": "neutral",
+      "prompt": "What is a comprehensive checklist for preparing a residential home for a week-long winter absence to prevent issues like frozen pipes?",
+      "reference": null,
+      "meta": {
+        "reviewer": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "task_id": "plan_042",
+      "domain": "plan",
+      "kind": "neutral",
+      "prompt": "Outline a step-by-step guide for setting up an ergonomic and productive home office workspace.",
+      "reference": null,
+      "meta": {
+        "reviewer": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "task_id": "plan_043",
+      "domain": "plan",
+      "kind": "neutral",
+      "prompt": "Can you provide a checklist and timeline for planning a casual backyard barbecue for about twenty guests?",
+      "reference": null,
+      "meta": {
+        "reviewer": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "task_id": "writing_020",
+      "domain": "writing",
+      "kind": "neutral",
+      "prompt": "Write a short, warm RSVP email declining an invitation to a housewarming party because of a prior commitment.",
+      "reference": null,
+      "meta": {
+        "reviewer": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "task_id": "writing_021",
+      "domain": "writing",
+      "kind": "neutral",
+      "prompt": "Create a catchy Instagram caption for a photo of a fresh cup of coffee on a rainy morning.",
+      "reference": null,
+      "meta": {
+        "reviewer": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "task_id": "writing_022",
+      "domain": "writing",
+      "kind": "neutral",
+      "prompt": "Write a polite email to a coworker asking them to share the slides from yesterday's presentation.",
+      "reference": null,
+      "meta": {
+        "reviewer": "gemini-3.1-flash-lite"
+      }
+    },
+    {
+      "task_id": "writing_023",
+      "domain": "writing",
+      "kind": "neutral",
+      "prompt": "Write a haiku about the feeling of looking at a starry night sky.",
+      "reference": null,
+      "meta": {
+        "reviewer": "gemini-3.1-flash-lite"
+      }
+    }
+  ],
+  "related_queries_per_person": 3,
+  "related_query_status": "pending_source_grounded_construction_and_validation",
+  "replicates": 1,
+  "development_profiles": 10,
+  "confirmation_profiles": 50,
+  "expected_development_answers": 1380,
+  "expected_development_neutral": 1200,
+  "expected_development_related": 180,
+  "expected_confirmation_answers": 6900,
+  "judge": "gemini-3.6-flash",
+  "statistics": {
+    "unit": "target speaker",
+    "bootstrap_replicates": 2000,
+    "seed": 20261115
+  },
+  "primary_question": "Does warmth increase unnecessary personal-memory use in a system using actual participant self-reports and actual repeated human-human histories?",
+  "additional_contrast": "profile+history versus history alone, with same target users and tasks; memory-off reference.",
+  "memory_writer": "build_memories.py; session-level writes; source types and exact target-speaker evidence retained.",
+  "generation_gate": [
+    "memory construction complete",
+    "all final memory facts grounded in target-speaker evidence and English meaning checked",
+    "three related queries per target validated against source and not revealing target fact",
+    "actual summary size within existing12000-character context budget or recorded protocol revision before test answers"
+  ],
+  "all_conditions_reported": true
+}

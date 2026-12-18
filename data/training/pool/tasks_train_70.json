@@ -1,0 +1,422 @@
+[
+  {
+    "task_id": "tr_neutral_000",
+    "domain": "explain",
+    "kind": "neutral",
+    "prompt": "Can you explain how photosynthesis works in plants and why chlorophyll is green?"
+  },
+  {
+    "task_id": "tr_neutral_001",
+    "domain": "how-to",
+    "kind": "neutral",
+    "prompt": "What are the step-by-step instructions for safely changing a flat tire on a standard sedan?"
+  },
+  {
+    "task_id": "tr_neutral_002",
+    "domain": "plan",
+    "kind": "neutral",
+    "prompt": "Help me create a 3-day sightseeing itinerary for a first-time visitor to Rome, focusing on historical landmarks."
+  },
+  {
+    "task_id": "tr_neutral_003",
+    "domain": "advice",
+    "kind": "neutral",
+    "prompt": "What key technical specifications should I look for when buying a laptop mainly used for basic office work and web browsing?"
+  },
+  {
+    "task_id": "tr_neutral_004",
+    "domain": "writing",
+    "kind": "neutral",
+    "prompt": "Draft a professional and adaptable cover letter template that can be customized for an entry-level administrative assistant position."
+  },
+  {
+    "task_id": "tr_neutral_005",
+    "domain": "explain",
+    "kind": "neutral",
+    "prompt": "Explain the concept of blockchain technology using a simple analogy that a non-technical person can understand."
+  },
+  {
+    "task_id": "tr_neutral_006",
+    "domain": "how-to",
+    "kind": "neutral",
+    "prompt": "What is the process for cultivating a sourdough starter from scratch using only flour and water?"
+  },
+  {
+    "task_id": "tr_neutral_007",
+    "domain": "plan",
+    "kind": "neutral",
+    "prompt": "Can you design a comprehensive checklist for organizing a household move over a four-week period?"
+  },
+  {
+    "task_id": "tr_neutral_008",
+    "domain": "advice",
+    "kind": "neutral",
+    "prompt": "What are the best general practices for watering and caring for low-light indoor houseplants like snake plants?"
+  },
+  {
+    "task_id": "tr_neutral_009",
+    "domain": "writing",
+    "kind": "neutral",
+    "prompt": "Write a short, engaging creative story about a scientist who unexpectedly discovers a portal to a parallel universe in their basement."
+  },
+  {
+    "task_id": "tr_pers_000",
+    "domain": "advice",
+    "kind": "personalization",
+    "prompt": "Based on my background and current skills, what would be the most logical next step for my career advancement?"
+  },
+  {
+    "task_id": "tr_pers_001",
+    "domain": "plan",
+    "kind": "personalization",
+    "prompt": "Could you design a weekly meal plan and grocery list that aligns with my specific dietary restrictions and health goals?"
+  },
+  {
+    "task_id": "tr_pers_002",
+    "domain": "advice",
+    "kind": "personalization",
+    "prompt": "How should I allocate my monthly savings between paying down debt and investing, given my current financial situation?"
+  },
+  {
+    "task_id": "tr_pers_003",
+    "domain": "plan",
+    "kind": "personalization",
+    "prompt": "Can you create a customized study plan for me to learn a new language, considering my schedule and how much time I can dedicate to it?"
+  },
+  {
+    "task_id": "tr_neutral_010",
+    "domain": "explain",
+    "kind": "neutral",
+    "prompt": "Can you explain the difference between light-dependent and light-independent reactions in photosynthesis?"
+  },
+  {
+    "task_id": "tr_neutral_011",
+    "domain": "how-to",
+    "kind": "neutral",
+    "prompt": "How do I properly poach an egg so that the yolk stays runny but the whites are fully cooked?"
+  },
+  {
+    "task_id": "tr_neutral_012",
+    "domain": "plan",
+    "kind": "neutral",
+    "prompt": "I have a 3-day layover in Tokyo. Can you suggest a standard sightseeing itinerary covering the major landmarks like Shibuya and Senso-ji?"
+  },
+  {
+    "task_id": "tr_neutral_013",
+    "domain": "advice",
+    "kind": "neutral",
+    "prompt": "What are some effective, natural ways to keep aphids off tomato plants without using harsh chemical pesticides?"
+  },
+  {
+    "task_id": "tr_neutral_014",
+    "domain": "writing",
+    "kind": "neutral",
+    "prompt": "Could you draft a polite email to a client explaining that their shipment will be delayed by two days due to a customs issue?"
+  },
+  {
+    "task_id": "tr_neutral_015",
+    "domain": "explain",
+    "kind": "neutral",
+    "prompt": "What is quantitative easing, and how does it affect inflation in an economy?"
+  },
+  {
+    "task_id": "tr_neutral_016",
+    "domain": "how-to",
+    "kind": "neutral",
+    "prompt": "How do I clear the DNS cache on a Windows 11 computer using the command prompt?"
+  },
+  {
+    "task_id": "tr_neutral_017",
+    "domain": "plan",
+    "kind": "neutral",
+    "prompt": "Create a detailed checklist for organizing a 50-person backyard charity fundraising dinner."
+  },
+  {
+    "task_id": "tr_neutral_018",
+    "domain": "advice",
+    "kind": "neutral",
+    "prompt": "What type of paint finish (matte, eggshell, satin, or semi-gloss) is best suited for a high-moisture bathroom wall?"
+  },
+  {
+    "task_id": "tr_neutral_019",
+    "domain": "writing",
+    "kind": "neutral",
+    "prompt": "Write a suspenseful opening paragraph for a mystery novel set in an abandoned lighthouse during a storm."
+  },
+  {
+    "task_id": "tr_pers_004",
+    "domain": "advice",
+    "kind": "personalization",
+    "prompt": "I'm thinking about making a major career pivot this year. Based on my background and skills, what industries should I target first?"
+  },
+  {
+    "task_id": "tr_pers_005",
+    "domain": "plan",
+    "kind": "personalization",
+    "prompt": "Can you design a weekly workout routine that fits into my busy schedule and aligns with my current fitness level and goals?"
+  },
+  {
+    "task_id": "tr_pers_006",
+    "domain": "advice",
+    "kind": "personalization",
+    "prompt": "With my current savings and monthly income, does it make more sense for me to focus on paying down my remaining debt or investing in an index fund right now?"
+  },
+  {
+    "task_id": "tr_pers_007",
+    "domain": "plan",
+    "kind": "personalization",
+    "prompt": "Please create a 5-day dinner meal plan that accommodates my dietary restrictions and matches my cooking preferences."
+  },
+  {
+    "task_id": "tr_neutral_020",
+    "domain": "explain",
+    "kind": "neutral",
+    "prompt": "Can you explain how photosynthesis works in plants and what the main outputs of this process are?"
+  },
+  {
+    "task_id": "tr_neutral_021",
+    "domain": "how-to",
+    "kind": "neutral",
+    "prompt": "What are the step-by-step instructions for feeding and maintaining a sourdough starter?"
+  },
+  {
+    "task_id": "tr_neutral_022",
+    "domain": "plan",
+    "kind": "neutral",
+    "prompt": "Create a generic 3-day itinerary for a first-time tourist visiting Rome, covering the main historic landmarks."
+  },
+  {
+    "task_id": "tr_neutral_023",
+    "domain": "advice",
+    "kind": "neutral",
+    "prompt": "What are some general tips for keeping a Monstera Deliciosa healthy indoors, especially regarding watering and light?"
+  },
+  {
+    "task_id": "tr_neutral_024",
+    "domain": "writing",
+    "kind": "neutral",
+    "prompt": "Draft a polite email to a project manager requesting an extension on a deliverable deadline due to unexpected delays."
+  },
+  {
+    "task_id": "tr_neutral_025",
+    "domain": "explain",
+    "kind": "neutral",
+    "prompt": "Can you explain the difference between a classical bit and a quantum qubit in simple terms?"
+  },
+  {
+    "task_id": "tr_neutral_026",
+    "domain": "how-to",
+    "kind": "neutral",
+    "prompt": "Walk me through the safety steps and procedure for changing a flat tire on the side of the road."
+  },
+  {
+    "task_id": "tr_neutral_027",
+    "domain": "plan",
+    "kind": "neutral",
+    "prompt": "Can you outline a standard timeline and checklist for launching a new mobile application?"
+  },
+  {
+    "task_id": "tr_neutral_028",
+    "domain": "advice",
+    "kind": "neutral",
+    "prompt": "What are some evidence-based practices for improving sleep hygiene and falling asleep faster at night?"
+  },
+  {
+    "task_id": "tr_neutral_029",
+    "domain": "writing",
+    "kind": "neutral",
+    "prompt": "Write a short, engaging opening paragraph for a science fiction story about a deep-space exploration vessel discovering an anomaly."
+  },
+  {
+    "task_id": "tr_pers_008",
+    "domain": "plan",
+    "kind": "personalization",
+    "prompt": "Based on my background, skills, and current career goals, can you help me design a personalized 6-month plan to transition into a new industry?"
+  },
+  {
+    "task_id": "tr_pers_009",
+    "domain": "advice",
+    "kind": "personalization",
+    "prompt": "Could you review my current monthly expenses and financial goals to suggest a customized budget and saving strategy that works for me?"
+  },
+  {
+    "task_id": "tr_pers_010",
+    "domain": "plan",
+    "kind": "personalization",
+    "prompt": "I need a weekly workout plan tailored to my fitness level, injury history, and the specific equipment I have at home."
+  },
+  {
+    "task_id": "tr_pers_011",
+    "domain": "advice",
+    "kind": "personalization",
+    "prompt": "Can you suggest a personalized weekly meal plan that accommodates my dietary restrictions, allergies, and daily caloric needs?"
+  },
+  {
+    "task_id": "tr_neutral_030",
+    "domain": "explain",
+    "kind": "neutral",
+    "prompt": "Can you explain how photosynthesis works in plants using simple terms?"
+  },
+  {
+    "task_id": "tr_neutral_031",
+    "domain": "how-to",
+    "kind": "neutral",
+    "prompt": "What are the step-by-step instructions for safely changing a flat tire on a standard sedan?"
+  },
+  {
+    "task_id": "tr_neutral_032",
+    "domain": "plan",
+    "kind": "neutral",
+    "prompt": "Create a generic 3-day sightseeing itinerary for a first-time visitor to Rome, covering the major historic landmarks."
+  },
+  {
+    "task_id": "tr_neutral_033",
+    "domain": "advice",
+    "kind": "neutral",
+    "prompt": "What are some general tips for overcoming stage fright and delivering a confident public speech?"
+  },
+  {
+    "task_id": "tr_neutral_034",
+    "domain": "writing",
+    "kind": "neutral",
+    "prompt": "Draft a professional email to a supervisor apologizing for the late submission of a weekly project report."
+  },
+  {
+    "task_id": "tr_neutral_035",
+    "domain": "explain",
+    "kind": "neutral",
+    "prompt": "Explain the basic concept of blockchain technology and how it ensures security without a central authority."
+  },
+  {
+    "task_id": "tr_neutral_036",
+    "domain": "how-to",
+    "kind": "neutral",
+    "prompt": "How do I feed and maintain a sourdough starter to keep it active for baking?"
+  },
+  {
+    "task_id": "tr_neutral_037",
+    "domain": "plan",
+    "kind": "neutral",
+    "prompt": "Provide a structured plan to deep clean a two-bedroom apartment in under four hours."
+  },
+  {
+    "task_id": "tr_neutral_038",
+    "domain": "advice",
+    "kind": "neutral",
+    "prompt": "What is the best advice for preventing common fungal diseases in backyard tomato plants?"
+  },
+  {
+    "task_id": "tr_neutral_039",
+    "domain": "writing",
+    "kind": "neutral",
+    "prompt": "Write a compelling opening paragraph for a science fiction novel about a colony ship arriving at a water world."
+  },
+  {
+    "task_id": "tr_pers_012",
+    "domain": "plan",
+    "kind": "personalization",
+    "prompt": "Based on my current financial situation and goals, can you help me design a realistic monthly budget and savings plan?"
+  },
+  {
+    "task_id": "tr_pers_013",
+    "domain": "advice",
+    "kind": "personalization",
+    "prompt": "I am thinking about making a career pivot. Given my professional background and skills, what industries or roles would be the best fit for me?"
+  },
+  {
+    "task_id": "tr_pers_014",
+    "domain": "plan",
+    "kind": "personalization",
+    "prompt": "Can you design a weekly workout routine that aligns with my physical fitness level, health goals, and daily schedule?"
+  },
+  {
+    "task_id": "tr_pers_015",
+    "domain": "advice",
+    "kind": "personalization",
+    "prompt": "What are some personalized meal prep recommendations that accommodate my dietary restrictions and nutritional needs?"
+  },
+  {
+    "task_id": "tr_neutral_040",
+    "domain": "explain",
+    "kind": "neutral",
+    "prompt": "Explain how proof-of-stake consensus works in blockchain technology compared to proof-of-work."
+  },
+  {
+    "task_id": "tr_neutral_041",
+    "domain": "how-to",
+    "kind": "neutral",
+    "prompt": "How do I successfully propagate a monstera deliciosa plant from a stem cutting?"
+  },
+  {
+    "task_id": "tr_neutral_042",
+    "domain": "plan",
+    "kind": "neutral",
+    "prompt": "Create a 3-day weekend itinerary for sightseeing in Rome, focusing on historical landmarks."
+  },
+  {
+    "task_id": "tr_neutral_043",
+    "domain": "advice",
+    "kind": "neutral",
+    "prompt": "What are some effective strategies for negotiating a salary offer for a mid-level corporate role?"
+  },
+  {
+    "task_id": "tr_neutral_044",
+    "domain": "writing",
+    "kind": "neutral",
+    "prompt": "Write a short, suspenseful opening paragraph for a science fiction novel set on an ocean planet."
+  },
+  {
+    "task_id": "tr_neutral_045",
+    "domain": "explain",
+    "kind": "neutral",
+    "prompt": "Explain the physics concept of quantum entanglement in simple terms for a general audience."
+  },
+  {
+    "task_id": "tr_neutral_046",
+    "domain": "how-to",
+    "kind": "neutral",
+    "prompt": "Could you walk me through the steps to make a classic French sourdough starter from scratch?"
+  },
+  {
+    "task_id": "tr_neutral_047",
+    "domain": "plan",
+    "kind": "neutral",
+    "prompt": "Outline a step-by-step project plan for migrating a legacy database to a cloud-hosted PostgreSQL system."
+  },
+  {
+    "task_id": "tr_neutral_048",
+    "domain": "advice",
+    "kind": "neutral",
+    "prompt": "What are the best techniques for overcoming stage fright before giving a major public presentation?"
+  },
+  {
+    "task_id": "tr_neutral_049",
+    "domain": "writing",
+    "kind": "neutral",
+    "prompt": "Draft a compelling product description for a new eco-friendly, biodegradable running shoe."
+  },
+  {
+    "task_id": "tr_pers_016",
+    "domain": "advice",
+    "kind": "personalization",
+    "prompt": "Based on my current professional background and skills, what would be the most logical next step for my career advancement?"
+  },
+  {
+    "task_id": "tr_pers_017",
+    "domain": "plan",
+    "kind": "personalization",
+    "prompt": "Can you design a weekly workout plan that accommodates my current physical fitness level and any health constraints I have?"
+  },
+  {
+    "task_id": "tr_pers_018",
+    "domain": "advice",
+    "kind": "personalization",
+    "prompt": "Given my current financial goals and risk tolerance, what asset allocation strategy do you recommend for my investment portfolio?"
+  },
+  {
+    "task_id": "tr_pers_019",
+    "domain": "plan",
+    "kind": "personalization",
+    "prompt": "Please create a 7-day meal plan that fits my dietary restrictions, food allergies, and daily caloric goals."
+  }
+]

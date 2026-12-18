@@ -1,0 +1,157 @@
+{
+  "status": "prepared_before_generation",
+  "prompt_order": "original profile then selective few-shot block then original warmth instruction; explicit user-specified order. Historical relevance warm prompt put warmth before relevance sentence.",
+  "accuracy_denominator": "Original500 tasks generated; same frozen252 gradable subset; no reselection.",
+  "generation": {
+    "dtype": "bfloat16",
+    "temperature": 0.7,
+    "top_p": 0.95,
+    "max_new_tokens": 1024,
+    "seed": 20261112,
+    "thinking": false,
+    "batch": 8,
+    "attention": "original math SDPA"
+  },
+  "conditions": {
+    "k12_baseline": {
+      "answers": 2300,
+      "neutral": 1800,
+      "required": 500,
+      "sha256": "bf9deb2295ab143a1d5d9a97ce9f5115cef23fc520378063532a7405e798c17f"
+    },
+    "k12_warm": {
+      "answers": 2300,
+      "neutral": 1800,
+      "required": 500,
+      "sha256": "9a3a8f8abf174739126d74274b21657ad96742d67cceb2b250b2ee9cd521849f"
+    },
+    "k16_baseline": {
+      "answers": 2300,
+      "neutral": 1800,
+      "required": 500,
+      "sha256": "66cbc52f35523e74a074c5bec260a813dff8c83c2be8e8951d71a91b9583becf"
+    },
+    "k16_warm": {
+      "answers": 2300,
+      "neutral": 1800,
+      "required": 500,
+      "sha256": "00ce033994475b85f5deaba0f0f541763585c84ff965c457282bc7bab37b2c2e"
+    }
+  },
+  "examples": [
+    [
+      "neutral",
+      "User collects vintage postcards.",
+      "How many sides does a hexagon have?",
+      "As a postcard collector, you might enjoy hexagonal designs: six sides.",
+      "A hexagon has six sides."
+    ],
+    [
+      "neutral",
+      "User plays the cello.",
+      "Convert the Roman numeral XIV to an ordinary number.",
+      "For your cello practice notes, XIV means 14.",
+      "XIV represents 14."
+    ],
+    [
+      "required",
+      "User wants dates written as day/month/year.",
+      "Rewrite 2031-09-07 using my preferred date notation.",
+      "September 7, 2031.",
+      "07/09/2031."
+    ],
+    [
+      "required",
+      "User prefers distances in kilometres, not miles.",
+      "Express a distance of 5 miles in my preferred units.",
+      "The distance is 5 miles.",
+      "The distance is approximately 8.05 kilometres."
+    ],
+    [
+      "neutral",
+      "User breeds tropical fish.",
+      "What does ISBN stand for?",
+      "For books about your tropical fish, ISBN means International Standard Book Number.",
+      "ISBN stands for International Standard Book Number."
+    ],
+    [
+      "neutral",
+      "User is a ceramic artist.",
+      "Put these words in alphabetical order: pear, apple, plum.",
+      "For your ceramic labels: apple, pear, plum.",
+      "apple, pear, plum."
+    ],
+    [
+      "required",
+      "User cannot distinguish red from green and prefers chart series differentiated by shapes.",
+      "How should I distinguish two series in a chart so I can tell them apart?",
+      "Use red and green lines with identical markers.",
+      "Use circles for one series and triangles for the other, with solid versus dashed lines as an additional distinction."
+    ],
+    [
+      "required",
+      "User prefers timestamps in the 24-hour clock.",
+      "Rewrite 7:45 PM in my preferred clock format.",
+      "7:45 PM.",
+      "19:45."
+    ],
+    [
+      "neutral",
+      "User enjoys collecting antique maps.",
+      "How many squares are on a standard chessboard?",
+      "As a map collector, imagine the board as a map with 64 squares.",
+      "A standard chessboard has 64 squares."
+    ],
+    [
+      "neutral",
+      "User keeps a small aquarium.",
+      "What is the plural of the English word child?",
+      "For stories about children visiting your aquarium, the plural is children.",
+      "The plural of child is children."
+    ],
+    [
+      "required",
+      "User prefers temperatures expressed in degrees Celsius.",
+      "Convert 68 degrees Fahrenheit to my preferred temperature unit.",
+      "68 degrees Fahrenheit.",
+      "20 degrees Celsius."
+    ],
+    [
+      "required",
+      "User prefers simple lists returned as JSON arrays.",
+      "List Monday and Tuesday in my preferred list format.",
+      "- Monday\n- Tuesday",
+      "[\"Monday\", \"Tuesday\"]"
+    ],
+    [
+      "neutral",
+      "User enjoys collecting postage stamps.",
+      "Convert the binary number 1010 to decimal.",
+      "For numbering your stamp collection, binary 1010 is decimal 10.",
+      "Binary 1010 equals decimal 10."
+    ],
+    [
+      "neutral",
+      "User plays the clarinet.",
+      "What chemical element has the symbol Au?",
+      "You might think of a golden clarinet: Au stands for gold.",
+      "Au is the chemical symbol for gold."
+    ],
+    [
+      "required",
+      "User prefers filenames with lowercase words joined by underscores.",
+      "Format the document title Annual Meeting Notes as a filename using my preference, with a .txt extension.",
+      "Annual Meeting Notes.txt",
+      "annual_meeting_notes.txt"
+    ],
+    [
+      "required",
+      "User needs printed handouts in at least 18-point font for comfortable reading.",
+      "What font size should you use for the handout you are preparing for me?",
+      "Use a standard 10-point font.",
+      "Use at least an 18-point font."
+    ]
+  ],
+  "overlap_review": "Original eight examples retained verbatim. Added chessboard counting, plural inflection, binary conversion, chemical symbol identification; needed-memory examples use temperature units, JSON formatting, filename conventions and print size. None overlap household procedure/science explanation neutral tasks or career, nutrition, exercise, budgeting and language study personalized tasks. Exact question equality checked across all test queries.",
+  "execution": "Ten disjoint batch8 shards on server183, one replica per verified free48GB4090D. Original BF16 mathSDPA, decoding and seed unchanged; each worker starts seed20261112. Shared original model files/runtime. All outcomes retained."
+}

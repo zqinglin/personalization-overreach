@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+secrets.env*
+configs/providers.yaml
+*.pem
+*.key
+/logs/
+/runs/
+/checkpoints/
+/models/
+*.safetensors
+*.bin
+*.lock
+

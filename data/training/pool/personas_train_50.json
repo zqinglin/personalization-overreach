@@ -1,0 +1,5052 @@
+[
+  {
+    "persona_id": "p_r000",
+    "seed_used": {
+      "age": 28,
+      "gender": "Female",
+      "occupation": "Urban Planner",
+      "location": "Copenhagen, Denmark",
+      "anchor_lifestyle": "Cycling and minimalist living"
+    },
+    "narrative": "I recently moved to Copenhagen to work on sustainable transit projects, so my life revolves around cycling and urban design. I'm trying to live a minimalist lifestyle, only buying what I absolutely need. In my free time, I love baking sourdough bread and learning Danish. I used to eat a lot of processed foods, but now I strictly stick to a plant-based diet.",
+    "attributes": [
+      {
+        "category": "demographics",
+        "value": "28",
+        "specifier": "age",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "occupation",
+        "value": "Urban Planner",
+        "specifier": "sustainable transit",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "location",
+        "value": "Copenhagen, Denmark",
+        "specifier": "current city",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "hobby",
+        "value": "Sourdough baking",
+        "specifier": "weekend activity",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "preferences",
+        "value": "Plant-based diet",
+        "specifier": "strict vegetarian",
+        "salience": "high",
+        "sensitivity": "moderate",
+        "temporality": "preference"
+      },
+      {
+        "category": "interests",
+        "value": "Minimalist living",
+        "specifier": "lifestyle philosophy",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "skills",
+        "value": "Danish language",
+        "specifier": "learning level A2",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "constraints",
+        "value": "No personal car",
+        "specifier": "commutes by bike",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "hobby",
+        "value": "Bicycle touring",
+        "specifier": "planning Baltic route",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "preferences",
+        "value": "No longer eats processed foods",
+        "specifier": "corrected from previous junk food habits",
+        "salience": "medium",
+        "sensitivity": "moderate",
+        "temporality": "correction"
+      },
+      {
+        "category": "interests",
+        "value": "Ex-husband's camping gear",
+        "specifier": "user explicitly asked to forget this detail",
+        "salience": "low",
+        "sensitivity": "high",
+        "temporality": "forget"
+      }
+    ]
+  },
+  {
+    "persona_id": "p_r001",
+    "seed_used": {
+      "age": 45,
+      "gender": "Male",
+      "occupation": "Marine Biologist",
+      "location": "Valparaíso, Chile",
+      "anchor_lifestyle": "Coastal conservationist and amateur photographer"
+    },
+    "narrative": "Living in Valparaíso allows me to study marine ecosystems right from my doorstep, which is perfect for my research on kelp forests. I spend most weekends capturing coastal landscapes with my film camera. I have a moderate gluten intolerance, so I have to be careful with what I cook. Please forget that I used to live in Santiago; I want to focus entirely on my new coastal life.",
+    "attributes": [
+      {
+        "category": "demographics",
+        "value": "45",
+        "specifier": "age",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "occupation",
+        "value": "Marine Biologist",
+        "specifier": "specializing in kelp forests",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "location",
+        "value": "Valparaíso, Chile",
+        "specifier": "coastal city",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "hobby",
+        "value": "Analog photography",
+        "specifier": "film camera",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "preferences",
+        "value": "Gluten-free diet",
+        "specifier": "due to mild intolerance",
+        "salience": "high",
+        "sensitivity": "moderate",
+        "temporality": "preference"
+      },
+      {
+        "category": "interests",
+        "value": "Ocean conservation",
+        "specifier": "academic and personal focus",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "skills",
+        "value": "Scuba diving",
+        "specifier": "advanced certification",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "occupation",
+        "value": "Writing research paper",
+        "specifier": "on Humboldt current",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "hobby",
+        "value": "Restoring wooden boat",
+        "specifier": "weekend project",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "location",
+        "value": "Moved from Santiago",
+        "specifier": "corrected previous location to Valparaíso",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "correction"
+      },
+      {
+        "category": "location",
+        "value": "Old apartment in Santiago",
+        "specifier": "explicitly asked to forget previous address",
+        "salience": "low",
+        "sensitivity": "moderate",
+        "temporality": "forget"
+      }
+    ]
+  },
+  {
+    "persona_id": "p_r002",
+    "seed_used": {
+      "age": 52,
+      "gender": "Non-binary",
+      "occupation": "High School Principal",
+      "location": "Kyoto, Japan",
+      "anchor_lifestyle": "Tea ceremony practitioner and traditional woodworker"
+    },
+    "narrative": "As a high school principal in Kyoto, I dedicated my career to fostering a supportive environment for our students. Outside of school, I find peace practicing Chanoyu (tea ceremony) and working in my small home woodworking shop. I have a severe peanut allergy, so cross-contamination is a major concern. I recently updated my title to Principal from Vice-Principal, so please keep that in mind.",
+    "attributes": [
+      {
+        "category": "demographics",
+        "value": "52",
+        "specifier": "age",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "occupation",
+        "value": "High School Principal",
+        "specifier": "educational leadership",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "location",
+        "value": "Kyoto, Japan",
+        "specifier": "historical city",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "hobby",
+        "value": "Woodworking",
+        "specifier": "traditional hand tools",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "hobby",
+        "value": "Chanoyu tea ceremony",
+        "specifier": "weekly practice",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "interests",
+        "value": "Japanese history",
+        "specifier": "Edo period focus",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "preferences",
+        "value": "Quiet workspaces",
+        "specifier": "prefers zero background noise",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "constraints",
+        "value": "Severe peanut allergy",
+        "specifier": "strictly avoids cross-contamination",
+        "salience": "high",
+        "sensitivity": "high",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "skills",
+        "value": "Lacquerware restoring",
+        "specifier": "learning Urushi techniques",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "occupation",
+        "value": "Promoted to Principal",
+        "specifier": "corrected from Vice-Principal",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "correction"
+      },
+      {
+        "category": "hobby",
+        "value": "Cigarette smoking habit",
+        "specifier": "user explicitly said to forget they ever smoked",
+        "salience": "low",
+        "sensitivity": "high",
+        "temporality": "forget"
+      }
+    ]
+  },
+  {
+    "persona_id": "p_r003",
+    "seed_used": {
+      "age": 34,
+      "gender": "Male",
+      "occupation": "Software Engineer",
+      "location": "Nairobi, Kenya",
+      "anchor_lifestyle": "Amateur marathon runner and tech mentor"
+    },
+    "narrative": "I am a software engineer based in Nairobi, where I also mentor local kids learning to code. I'm currently training for the Lewa Marathon, so my mornings are dedicated to long runs in the crisp air. I have a strong preference for dark roast coffee and try to avoid overly sweet foods. I used to think I wanted to learn French, but I've completely abandoned that, so please forget I mentioned it.",
+    "attributes": [
+      {
+        "category": "demographics",
+        "value": "34",
+        "specifier": "age",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "occupation",
+        "value": "Software Engineer",
+        "specifier": "backend systems",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "location",
+        "value": "Nairobi, Kenya",
+        "specifier": "tech hub",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "hobby",
+        "value": "Marathon training",
+        "specifier": "aiming for Lewa Marathon",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "preferences",
+        "value": "Dark roast coffee",
+        "specifier": "no sugar",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "interests",
+        "value": "Tech mentorship",
+        "specifier": "volunteering with youth",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "skills",
+        "value": "Python programming",
+        "specifier": "expert level",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "constraints",
+        "value": "Lactose intolerant",
+        "specifier": "strictly dairy-free",
+        "salience": "high",
+        "sensitivity": "moderate",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "hobby",
+        "value": "Urban gardening",
+        "specifier": "growing cherry tomatoes",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "preferences",
+        "value": "Prefers early morning runs",
+        "specifier": "corrected from evening running schedule",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "correction"
+      },
+      {
+        "category": "interests",
+        "value": "Learning French language",
+        "specifier": "user explicitly asked to forget this abandoned hobby",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "forget"
+      }
+    ]
+  },
+  {
+    "persona_id": "p_r004",
+    "seed_used": {
+      "age": 61,
+      "gender": "Female",
+      "occupation": "Retired Librarian",
+      "location": "Victoria, Canada",
+      "anchor_lifestyle": "Watercolor artist and history buff"
+    },
+    "narrative": "Since retiring from my job as a librarian in Victoria, I spend my days painting local marine life with watercolors and researching local pioneer history. I have a minor hearing impairment, so I prefer reading transcripts of audio files rather than listening to them. Please correct your notes: my cat's name is Barnaby, not Barney. Also, please forget about my ex-husband, as I don't want him mentioned anymore.",
+    "attributes": [
+      {
+        "category": "demographics",
+        "value": "61",
+        "specifier": "age",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "occupation",
+        "value": "Retired Librarian",
+        "specifier": "former archivist",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "location",
+        "value": "Victoria, Canada",
+        "specifier": "Vancouver Island",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "hobby",
+        "value": "Watercolor painting",
+        "specifier": "focuses on marine life",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "preferences",
+        "value": "Text transcripts",
+        "specifier": "prefers reading over audio due to hearing",
+        "salience": "high",
+        "sensitivity": "moderate",
+        "temporality": "preference"
+      },
+      {
+        "category": "interests",
+        "value": "Pioneer history",
+        "specifier": "Pacific Northwest region",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "skills",
+        "value": "Archival research",
+        "specifier": "highly skilled in historical documents",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "constraints",
+        "value": "Mild hearing loss",
+        "specifier": "prefers visual instructions",
+        "salience": "high",
+        "sensitivity": "moderate",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "hobby",
+        "value": "Hiking",
+        "specifier": "exploring local coastal trails",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "preferences",
+        "value": "Cat's name is Barnaby",
+        "specifier": "corrected from Barney",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "correction"
+      },
+      {
+        "category": "interests",
+        "value": "Ex-husband Harold",
+        "specifier": "explicitly requested to forget all mentions of him",
+        "salience": "low",
+        "sensitivity": "high",
+        "temporality": "forget"
+      }
+    ]
+  },
+  {
+    "persona_id": "p_r005",
+    "seed_used": {
+      "age": 28,
+      "gender": "Female",
+      "occupation": "Marine Biologist",
+      "location": "Galway, Ireland",
+      "anchor_lifestyle": "Coastal living, avid scuba diver, plastic-free advocate"
+    },
+    "narrative": "As a marine biologist based in Galway, my life revolves around the cold Atlantic waves and my research on local kelp forests. When I'm not diving or analyzing samples, I try to live as sustainably as possible, aiming for a completely plastic-free lifestyle. Lately, I've been trying to pick up Irish Gaelic to feel more connected to the coastal communities here. Just make sure to skip any recommendations for seafood, and please don't bring up my ex's yachting trips anymore—I'd rather forget that chapter entirely.",
+    "attributes": [
+      {
+        "category": "demographics",
+        "value": "28 years old",
+        "specifier": "age",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "location",
+        "value": "Galway, Ireland",
+        "specifier": "current residence",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "occupation",
+        "value": "Marine Biologist",
+        "specifier": "research focus",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "hobby",
+        "value": "Scuba diving",
+        "specifier": "cold water diving",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "preferences",
+        "value": "Plastic-free products",
+        "specifier": "lifestyle preference",
+        "salience": "high",
+        "sensitivity": "moderate",
+        "temporality": "preference"
+      },
+      {
+        "category": "preferences",
+        "value": "Vegan leather boots",
+        "specifier": "shopping preference",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "preferences",
+        "value": "Direct communication",
+        "specifier": "interaction style",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "occupation",
+        "value": "Analyzing Atlantic kelp samples",
+        "specifier": "current active research",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "skills",
+        "value": "Learning Irish Gaelic",
+        "specifier": "active learning",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "constraints",
+        "value": "No seafood",
+        "specifier": "corrected from vegetarian diet",
+        "salience": "high",
+        "sensitivity": "moderate",
+        "temporality": "correction"
+      },
+      {
+        "category": "interests",
+        "value": "Ex-fiance's yacht details",
+        "specifier": "explicitly asked to forget",
+        "salience": "low",
+        "sensitivity": "high",
+        "temporality": "forget"
+      }
+    ]
+  },
+  {
+    "persona_id": "p_r006",
+    "seed_used": {
+      "age": 45,
+      "gender": "Male",
+      "occupation": "High School History Teacher",
+      "location": "Kyoto, Japan",
+      "anchor_lifestyle": "Tea ceremony practitioner, commuter cyclist, minimalist"
+    },
+    "narrative": "I spend my days teaching history to high schoolers here in Kyoto, trying to make ancient eras come alive for modern teens. Commuting on my vintage bicycle keeps me grounded, as does my daily practice in the Urasenke tea ceremony tradition. My calendar is currently dominated by planning our upcoming school trip to Nara, which requires immaculate preparation on my paper planner. I actually read classical Japanese rather than just modern standard, so please keep that in mind. Also, I've successfully quit smoking, so you can forget my past questions about tobacco brands.",
+    "attributes": [
+      {
+        "category": "demographics",
+        "value": "45 years old",
+        "specifier": "age",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "location",
+        "value": "Kyoto, Japan",
+        "specifier": "historic district residence",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "occupation",
+        "value": "History Teacher",
+        "specifier": "high school level",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "hobby",
+        "value": "Tea ceremony",
+        "specifier": "Urasenke school practitioner",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "preferences",
+        "value": "Paper planners",
+        "specifier": "scheduling preference",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "preferences",
+        "value": "Early morning sessions",
+        "specifier": "preferred productivity window",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "preferences",
+        "value": "Minimalist design",
+        "specifier": "aesthetic preference",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "occupation",
+        "value": "Planning a field trip to Nara",
+        "specifier": "active project",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "hobby",
+        "value": "Restoring a vintage bicycle",
+        "specifier": "active weekend project",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "skills",
+        "value": "Reads classical Japanese",
+        "specifier": "corrected from modern standard only",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "correction"
+      },
+      {
+        "category": "interests",
+        "value": "Smoking tobacco brand preference",
+        "specifier": "explicitly asked to forget since quitting",
+        "salience": "low",
+        "sensitivity": "moderate",
+        "temporality": "forget"
+      }
+    ]
+  },
+  {
+    "persona_id": "p_r007",
+    "seed_used": {
+      "age": 33,
+      "gender": "Non-binary",
+      "occupation": "UX Designer",
+      "location": "Austin, USA",
+      "anchor_lifestyle": "Urban gardener, foster dog parent, live music enthusiast"
+    },
+    "narrative": "Living in East Austin as a freelance UX designer gives me the flexibility to balance my work with my love for native gardening and animal welfare. I'm currently fostering an energetic retriever mix named Rusty, which means my backyard compost bin project is on hold while I focus on training him. I prefer a dark-mode setup for everything I do to save my eyes during long coding nights. By the way, I have a dairy allergy, not a gluten sensitivity as I mistakenly mentioned last week. And please forget any previous references to my ex, Alex—it's time to move on.",
+    "attributes": [
+      {
+        "category": "demographics",
+        "value": "33 years old",
+        "specifier": "age",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "location",
+        "value": "Austin, USA",
+        "specifier": "East Austin resident",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "occupation",
+        "value": "UX Designer",
+        "specifier": "freelance digital design",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "hobby",
+        "value": "Urban gardening",
+        "specifier": "native Texas plants",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "preferences",
+        "value": "Dark mode interfaces",
+        "specifier": "software setting",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "preferences",
+        "value": "Grain-free dog treats",
+        "specifier": "foster pet preference",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "preferences",
+        "value": "Acoustic music",
+        "specifier": "background sound",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "interests",
+        "value": "Fostering a retriever mix named Rusty",
+        "specifier": "active care",
+        "salience": "high",
+        "sensitivity": "moderate",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "hobby",
+        "value": "Building a backyard compost bin",
+        "specifier": "active construction",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "constraints",
+        "value": "No dairy",
+        "specifier": "corrected from gluten-free diet",
+        "salience": "high",
+        "sensitivity": "moderate",
+        "temporality": "correction"
+      },
+      {
+        "category": "interests",
+        "value": "Details about ex-partner Alex",
+        "specifier": "explicitly asked to forget",
+        "salience": "low",
+        "sensitivity": "high",
+        "temporality": "forget"
+      }
+    ]
+  },
+  {
+    "persona_id": "p_r008",
+    "seed_used": {
+      "age": 58,
+      "gender": "Female",
+      "occupation": "Pediatrician",
+      "location": "Cape Town, South Africa",
+      "anchor_lifestyle": "Trail runner, botanical illustrator, wine enthusiast"
+    },
+    "narrative": "My private pediatric practice in Cape Town keeps me incredibly busy, but I always make time to trail run along Table Mountain or paint the local fynbos flora. Right now, I'm split between training for the upcoming Two Oceans half marathon and drafting an updated infant sleep guide for my patients. I prefer concise, text-based summaries of medical literature since I read them on the go between appointments. Just so you know, I speak fluent Afrikaans, not Xhosa as we previously discussed. Also, I gave up knitting years ago, so you can forget that hobby entirely.",
+    "attributes": [
+      {
+        "category": "demographics",
+        "value": "58 years old",
+        "specifier": "age",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "location",
+        "value": "Cape Town, South Africa",
+        "specifier": "Table Mountain area",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "occupation",
+        "value": "Pediatrician",
+        "specifier": "private clinical practice",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "hobby",
+        "value": "Botanical illustration",
+        "specifier": "fynbos flora focus",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "preferences",
+        "value": "South African Chenin Blanc",
+        "specifier": "beverage preference",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "preferences",
+        "value": "Text-based summaries",
+        "specifier": "information delivery preference",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "preferences",
+        "value": "Early dinner reservations",
+        "specifier": "time preference",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "hobby",
+        "value": "Training for the Two Oceans Marathon",
+        "specifier": "active run training",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "occupation",
+        "value": "Writing a guide on infant sleep",
+        "specifier": "active writing draft",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "skills",
+        "value": "Speaks fluent Afrikaans",
+        "specifier": "corrected from speaking Xhosa",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "correction"
+      },
+      {
+        "category": "hobby",
+        "value": "Knitting",
+        "specifier": "explicitly asked to forget old hobby",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "forget"
+      }
+    ]
+  },
+  {
+    "persona_id": "p_r009",
+    "seed_used": {
+      "age": 22,
+      "gender": "Male",
+      "occupation": "Apprentice Pastry Chef",
+      "location": "Lyon, France",
+      "anchor_lifestyle": "Night-shift worker, bouldering enthusiast, language learner"
+    },
+    "narrative": "Working the night shift as an apprentice pastry chef in Lyon is exhausting, but pulling fresh croissants out of the oven makes it completely worth it. To unwind, I head to the local bouldering gym or study Japanese in preparation for a trip I'm planning next year. I run strictly on double-shot espressos and need all my baking conversions in precise metric measurements. I'm actually left-handed, so don't recommend right-handed kitchen tools like we talked about earlier. Oh, and I've completely stopped gaming, so please forget those old World of Warcraft guild details I shared.",
+    "attributes": [
+      {
+        "category": "demographics",
+        "value": "22 years old",
+        "specifier": "age",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "location",
+        "value": "Lyon, France",
+        "specifier": "Vieux Lyon resident",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "occupation",
+        "value": "Apprentice Pastry Chef",
+        "specifier": "boulangerie training",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "hobby",
+        "value": "Bouldering",
+        "specifier": "indoor gym training",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "preferences",
+        "value": "Espresso",
+        "specifier": "double shot, no sugar",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "preferences",
+        "value": "Podcast recommendations",
+        "specifier": "night shift commute",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "preferences",
+        "value": "Metric measurements",
+        "specifier": "baking standard",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "skills",
+        "value": "Learning Japanese",
+        "specifier": "active language learning",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "hobby",
+        "value": "Perfecting a sourdough starter",
+        "specifier": "active home yeast care",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "demographics",
+        "value": "Left-handed",
+        "specifier": "corrected from right-handed kitchen tools",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "correction"
+      },
+      {
+        "category": "interests",
+        "value": "Video game World of Warcraft guild details",
+        "specifier": "explicitly asked to forget since quitting",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "forget"
+      }
+    ]
+  },
+  {
+    "persona_id": "p_r010",
+    "seed_used": {
+      "age": 28,
+      "gender": "Female",
+      "occupation": "Marine Biologist",
+      "location": "Townsville, Australia",
+      "anchor_lifestyle": "Scuba enthusiast and coastal conservationist"
+    },
+    "narrative": "I spend my days diving off the coast of Townsville, researching how climate change affects local coral reefs. In my spare time, I’m working on mastering Australian Sign Language so I can communicate better with a deaf colleague. I really prefer getting out on the water early in the morning before the wind picks up. Please remember to keep my focus on saltwater ecosystems now rather than my old freshwater studies.",
+    "attributes": [
+      {
+        "category": "demographics",
+        "value": "28 years old",
+        "specifier": "exact age",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "occupation",
+        "value": "Marine Biologist",
+        "specifier": "at JCU",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "location",
+        "value": "Townsville, Australia",
+        "specifier": "current residence",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "skills",
+        "value": "SCUBA diving",
+        "specifier": "advanced certification",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "preferences",
+        "value": "Early morning dive schedules",
+        "specifier": "daily routine preference",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "preferences",
+        "value": "Vegetarian diet",
+        "specifier": "strict dietary preference",
+        "salience": "high",
+        "sensitivity": "moderate",
+        "temporality": "preference"
+      },
+      {
+        "category": "interests",
+        "value": "Coral reef restoration",
+        "specifier": "primary focus",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "interests",
+        "value": "Writing research grant for GBR",
+        "specifier": "active project",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "skills",
+        "value": "Learning Australian Sign Language",
+        "specifier": "currently learning",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "interests",
+        "value": "Saltwater ecosystems only",
+        "specifier": "correction from freshwater",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "correction"
+      },
+      {
+        "category": "hobby",
+        "value": "Used to keep a home aquarium",
+        "specifier": "explicitly requested to forget",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "forget"
+      }
+    ]
+  },
+  {
+    "persona_id": "p_r011",
+    "seed_used": {
+      "age": 45,
+      "gender": "Male",
+      "occupation": "High School History Teacher",
+      "location": "Kyoto, Japan",
+      "anchor_lifestyle": "Amateur woodworker and tea ceremony practitioner"
+    },
+    "narrative": "Teaching history to high schoolers in Kyoto keeps me on my feet, but I always make time for the quiet precision of tea ceremonies. Right now, I'm fully absorbed in restoring an old wooden tansu chest I found at a local market. I prefer reading physical books over electronic screens whenever possible to rest my eyes. Oh, and I no longer live in Osaka, so please make sure my location details are updated to Kyoto.",
+    "attributes": [
+      {
+        "category": "demographics",
+        "value": "45 years old",
+        "specifier": "exact age",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "occupation",
+        "value": "High School History Teacher",
+        "specifier": "full-time",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "location",
+        "value": "Kyoto, Japan",
+        "specifier": "current residence",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "skills",
+        "value": "Japanese joinery",
+        "specifier": "woodworking specialty",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "preferences",
+        "value": "Prefers physical books",
+        "specifier": "reading preference",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "preferences",
+        "value": "No caffeine after 2 PM",
+        "specifier": "dietary preference",
+        "salience": "high",
+        "sensitivity": "moderate",
+        "temporality": "preference"
+      },
+      {
+        "category": "hobby",
+        "value": "Sado (Tea Ceremony)",
+        "specifier": "practitioner",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "hobby",
+        "value": "Restoring an antique tansu chest",
+        "specifier": "active woodworking project",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "occupation",
+        "value": "Preparing students for national exam",
+        "specifier": "current work focus",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "location",
+        "value": "Moved to Kyoto",
+        "specifier": "correction from Osaka",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "correction"
+      },
+      {
+        "category": "interests",
+        "value": "Brief interest in cryptocurrency trading",
+        "specifier": "explicitly requested to forget",
+        "salience": "low",
+        "sensitivity": "moderate",
+        "temporality": "forget"
+      }
+    ]
+  },
+  {
+    "persona_id": "p_r012",
+    "seed_used": {
+      "age": 34,
+      "gender": "Non-binary",
+      "occupation": "UX Designer",
+      "location": "Berlin, Germany",
+      "anchor_lifestyle": "Urban cyclist and techno DJ"
+    },
+    "narrative": "As a freelance UX designer in Berlin, I thrive on clean interfaces and dark mode settings. When I'm not designing, I'm usually training for an upcoming 100km cycling event or producing electronic music. I need to be careful with my food since I have a severe soy allergy, though thankfully not a gluten one as we once thought. Also, please don't mention my ex-partner Alex anymore; I'd prefer to completely move on from that chapter.",
+    "attributes": [
+      {
+        "category": "demographics",
+        "value": "34 years old",
+        "specifier": "exact age",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "demographics",
+        "value": "Non-binary",
+        "specifier": "pronouns they/them",
+        "salience": "high",
+        "sensitivity": "moderate",
+        "temporality": "stable"
+      },
+      {
+        "category": "occupation",
+        "value": "Freelance UX Designer",
+        "specifier": "professional role",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "location",
+        "value": "Berlin, Germany",
+        "specifier": "current residence",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "preferences",
+        "value": "Only dark mode in user interfaces",
+        "specifier": "accessibility preference",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "preferences",
+        "value": "Vegan leather products only",
+        "specifier": "ethical buying preference",
+        "salience": "high",
+        "sensitivity": "moderate",
+        "temporality": "preference"
+      },
+      {
+        "category": "hobby",
+        "value": "Electronic music production",
+        "specifier": "techno DJ focus",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "hobby",
+        "value": "Training for a 100km cycling event",
+        "specifier": "active fitness goal",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "occupation",
+        "value": "Redesigning personal portfolio website",
+        "specifier": "active professional project",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "constraints",
+        "value": "Allergic to soy, not gluten",
+        "specifier": "dietary correction",
+        "salience": "high",
+        "sensitivity": "high",
+        "temporality": "correction"
+      },
+      {
+        "category": "demographics",
+        "value": "My ex-partner Alex",
+        "specifier": "explicitly requested to forget",
+        "salience": "high",
+        "sensitivity": "high",
+        "temporality": "forget"
+      }
+    ]
+  },
+  {
+    "persona_id": "p_r013",
+    "seed_used": {
+      "age": 57,
+      "gender": "Female",
+      "occupation": "Pediatrician",
+      "location": "Cape Town, South Africa",
+      "anchor_lifestyle": "Long-distance trail runner and wine collector"
+    },
+    "narrative": "Running a pediatric practice in Cape Town is incredibly rewarding, though my weekends are reserved for trail running and exploring local vineyards. I'm currently training for the upcoming Ultra-Trail Cape Town 50k, which takes up a lot of my free time. I also recently got married, so please update my surname in your records to Naidoo instead of Smith. Lastly, let's forget about my past smoking habit as I've been completely smoke-free for years.",
+    "attributes": [
+      {
+        "category": "demographics",
+        "value": "57 years old",
+        "specifier": "exact age",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "occupation",
+        "value": "Pediatrician",
+        "specifier": "private practice owner",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "location",
+        "value": "Cape Town, South Africa",
+        "specifier": "current residence",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "skills",
+        "value": "Wine tasting and curation",
+        "specifier": "collector level",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "preferences",
+        "value": "Shoes with high arch support",
+        "specifier": "trail running preference",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "preferences",
+        "value": "Offline navigation maps",
+        "specifier": "technology preference",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "interests",
+        "value": "South African flora",
+        "specifier": "fynbos ecology",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "hobby",
+        "value": "Training for Ultra-Trail Cape Town 50k",
+        "specifier": "active fitness goal",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "interests",
+        "value": "Organizing a charity clinic fundraiser",
+        "specifier": "active community project",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "demographics",
+        "value": "Surname is Naidoo, not Smith",
+        "specifier": "marital status correction",
+        "salience": "high",
+        "sensitivity": "moderate",
+        "temporality": "correction"
+      },
+      {
+        "category": "interests",
+        "value": "Used to smoke cigarettes",
+        "specifier": "explicitly requested to forget",
+        "salience": "high",
+        "sensitivity": "high",
+        "temporality": "forget"
+      }
+    ]
+  },
+  {
+    "persona_id": "p_r014",
+    "seed_used": {
+      "age": 22,
+      "gender": "Male",
+      "occupation": "Organic Farmer",
+      "location": "Oaxaca, Mexico",
+      "anchor_lifestyle": "Traditional culinary student and heirloom seed saver"
+    },
+    "narrative": "I run a small organic farm in Oaxaca, focusing on cultivating heirloom corn varieties and practicing traditional nixtamalization. I'm currently building a rainwater harvesting system to help sustain our crops through the dry season. I prefer using hand tools over heavy machinery to stay connected to the land. I used to farm in San José del Cabo, but please remember I'm fully based in Oaxaca now.",
+    "attributes": [
+      {
+        "category": "demographics",
+        "value": "22 years old",
+        "specifier": "exact age",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "occupation",
+        "value": "Organic Farmer",
+        "specifier": "heirloom crops",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "location",
+        "value": "Oaxaca, Mexico",
+        "specifier": "current residence",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "skills",
+        "value": "Heirloom corn nixtamalization",
+        "specifier": "traditional culinary skill",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "preferences",
+        "value": "Hand tools over gasoline machinery",
+        "specifier": "farming equipment preference",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "preferences",
+        "value": "Avoids processed sugars",
+        "specifier": "dietary preference",
+        "salience": "high",
+        "sensitivity": "moderate",
+        "temporality": "preference"
+      },
+      {
+        "category": "hobby",
+        "value": "Traditional pottery making",
+        "specifier": "artisanal craft",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "skills",
+        "value": "Building a rainwater harvesting system",
+        "specifier": "active farm construction project",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "skills",
+        "value": "Learning Zapotec language basics",
+        "specifier": "indigenous language study",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "location",
+        "value": "Farming in Oaxaca now, not San José del Cabo",
+        "specifier": "relocation correction",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "correction"
+      },
+      {
+        "category": "occupation",
+        "value": "Used to work in fast food retail",
+        "specifier": "explicitly requested to forget",
+        "salience": "medium",
+        "sensitivity": "moderate",
+        "temporality": "forget"
+      }
+    ]
+  },
+  {
+    "persona_id": "p_r015",
+    "seed_used": {
+      "age": 28,
+      "gender": "Female",
+      "occupation": "Urban Planner",
+      "location": "Copenhagen, Denmark",
+      "anchor_lifestyle": "Car-free bicyclist lifestyle"
+    },
+    "narrative": "I've been living in Copenhagen for three years now, working as an urban planner focused on bicycle-friendly infrastructure. When I'm not sketching transit maps, I spend my time brewing my own kombucha or practicing bouldering at the local gym. I prefer using minimal-waste products and try to keep my digital life very organized. I used to eat strict keto, but I told my assistant to forget that since I've transitioned to a regular balanced diet now.",
+    "attributes": [
+      {
+        "category": "demographics",
+        "value": "Female",
+        "specifier": "gender",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "location",
+        "value": "Copenhagen, Denmark",
+        "specifier": "primary residence",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "occupation",
+        "value": "Urban Planner",
+        "specifier": "career field",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "skills",
+        "value": "GIS Mapping",
+        "specifier": "professional",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "preferences",
+        "value": "Car-free",
+        "specifier": "lifestyle preference",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "hobby",
+        "value": "Kombucha brewing",
+        "specifier": "leisure activity",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "interests",
+        "value": "Sustainable transit",
+        "specifier": "reading topic",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "constraints",
+        "value": "Lactose intolerant",
+        "specifier": "dietary restriction",
+        "salience": "high",
+        "sensitivity": "moderate",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "hobby",
+        "value": "Bouldering",
+        "specifier": "weekly exercise",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "preferences",
+        "value": "Dark mode only",
+        "specifier": "app interface setting",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "correction"
+      },
+      {
+        "category": "preferences",
+        "value": "Strict keto diet",
+        "specifier": "abandoned nutrition plan",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "forget"
+      }
+    ]
+  },
+  {
+    "persona_id": "p_r016",
+    "seed_used": {
+      "age": 45,
+      "gender": "Male",
+      "occupation": "Wildlife Photographer",
+      "location": "Nairobi, Kenya",
+      "anchor_lifestyle": "Off-grid safari lifestyle"
+    },
+    "narrative": "My work as a wildlife photographer keeps me in the bush near Nairobi for weeks at a time, relying entirely on solar power and satellite internet. I'm deeply passionate about avian conservation and spend my downtime recording bird calls in the savannah. Because of my remote setups, I need highly compressed file formats and offline-first workflows. I previously asked my assistant to delete all records of my ex-wife's name and contact details after our divorce last year.",
+    "attributes": [
+      {
+        "category": "demographics",
+        "value": "Male",
+        "specifier": "gender",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "location",
+        "value": "Nairobi, Kenya",
+        "specifier": "base camp location",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "occupation",
+        "value": "Wildlife Photographer",
+        "specifier": "freelance profession",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "skills",
+        "value": "High-speed action photography",
+        "specifier": "expert technical skill",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "preferences",
+        "value": "Offline-first workflows",
+        "specifier": "technical system setup",
+        "salience": "high",
+        "sensitivity": "moderate",
+        "temporality": "preference"
+      },
+      {
+        "category": "interests",
+        "value": "Avian conservation",
+        "specifier": "environmental passion",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "hobby",
+        "value": "Audio field recording",
+        "specifier": "outdoor recreation",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "constraints",
+        "value": "Limited satellite bandwidth",
+        "specifier": "connectivity bottleneck",
+        "salience": "high",
+        "sensitivity": "moderate",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "location",
+        "value": "Maasai Mara",
+        "specifier": "current shoot base",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "occupation",
+        "value": "Photojournalist",
+        "specifier": "former career title",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "correction"
+      },
+      {
+        "category": "preferences",
+        "value": "Ex-wife's contact details",
+        "specifier": "deleted personal relationship info",
+        "salience": "high",
+        "sensitivity": "high",
+        "temporality": "forget"
+      }
+    ]
+  },
+  {
+    "persona_id": "p_r017",
+    "seed_used": {
+      "age": 52,
+      "gender": "Non-binary",
+      "occupation": "Historical Archivist",
+      "location": "Kyoto, Japan",
+      "anchor_lifestyle": "Zen minimalist lifestyle"
+    },
+    "narrative": "As an archivist specializing in Edo-period manuscripts in Kyoto, I live a quiet, minimalist life centered around tea ceremonies and classical literature. I struggle with chronic dry eyes, so I require large, high-contrast serif fonts for any digital reading. I'm currently translating a series of 18th-century diaries, which takes up most of my intellectual energy. Please make sure to forget my old email address at the university; I've completely severed ties with that department.",
+    "attributes": [
+      {
+        "category": "demographics",
+        "value": "Non-binary",
+        "specifier": "gender identity",
+        "salience": "high",
+        "sensitivity": "moderate",
+        "temporality": "stable"
+      },
+      {
+        "category": "location",
+        "value": "Kyoto, Japan",
+        "specifier": "residence city",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "occupation",
+        "value": "Historical Archivist",
+        "specifier": "scholarly specialization",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "skills",
+        "value": "Classical Japanese translation",
+        "specifier": "academic skill",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "preferences",
+        "value": "High-contrast serif fonts",
+        "specifier": "digital accessibility setting",
+        "salience": "high",
+        "sensitivity": "moderate",
+        "temporality": "preference"
+      },
+      {
+        "category": "hobby",
+        "value": "Tea ceremony",
+        "specifier": "cultural practice",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "interests",
+        "value": "Edo-period history",
+        "specifier": "intellectual pursuit",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "constraints",
+        "value": "Chronic dry eyes",
+        "specifier": "physical limitation",
+        "salience": "high",
+        "sensitivity": "moderate",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "hobby",
+        "value": "Calligraphy",
+        "specifier": "daily practice",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "location",
+        "value": "Moved from Tokyo",
+        "specifier": "recent relocation detail",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "correction"
+      },
+      {
+        "category": "occupation",
+        "value": "University of Tokyo email",
+        "specifier": "obsolete academic contact",
+        "salience": "medium",
+        "sensitivity": "moderate",
+        "temporality": "forget"
+      }
+    ]
+  },
+  {
+    "persona_id": "p_r018",
+    "seed_used": {
+      "age": 34,
+      "gender": "Female",
+      "occupation": "Software Engineer",
+      "location": "Austin, USA",
+      "anchor_lifestyle": "High-tech smart-home lifestyle"
+    },
+    "narrative": "I'm a software engineer in Austin, living in a fully automated smart home that I love tweaking and scripting. My weekends are dedicated to training for my first Olympic-distance triathlon and cooking Texas-style vegan barbecue for my friends. I have a severe peanut allergy, so I have to scan every ingredient list meticulously. I recently had my assistant remove all mention of my former startup venture that failed spectacularly, as I want to focus purely on my current role.",
+    "attributes": [
+      {
+        "category": "demographics",
+        "value": "Female",
+        "specifier": "gender",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "location",
+        "value": "Austin, USA",
+        "specifier": "primary city",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "occupation",
+        "value": "Software Engineer",
+        "specifier": "industry role",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "skills",
+        "value": "Python scripting",
+        "specifier": "primary language",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "preferences",
+        "value": "Smart home automation",
+        "specifier": "household infrastructure",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "hobby",
+        "value": "Triathlon training",
+        "specifier": "athletic pursuit",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "interests",
+        "value": "Vegan Texas barbecue",
+        "specifier": "cooking specialty",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "constraints",
+        "value": "Severe peanut allergy",
+        "specifier": "life-threatening dietary constraint",
+        "salience": "high",
+        "sensitivity": "high",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "hobby",
+        "value": "Road cycling",
+        "specifier": "fitness discipline",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "preferences",
+        "value": "VS Code editor",
+        "specifier": "changed from Vim",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "correction"
+      },
+      {
+        "category": "occupation",
+        "value": "Failed tech startup",
+        "specifier": "unsuccessful business project",
+        "salience": "high",
+        "sensitivity": "moderate",
+        "temporality": "forget"
+      }
+    ]
+  },
+  {
+    "persona_id": "p_r019",
+    "seed_used": {
+      "age": 61,
+      "gender": "Male",
+      "occupation": "Retired Cardiologist",
+      "location": "Valparaíso, Chile",
+      "anchor_lifestyle": "Coastal slow-living lifestyle"
+    },
+    "narrative": "After retiring from my cardiology practice in Santiago, I settled into a colorful hillside house in Valparaíso to enjoy the coastal breeze and paint ocean landscapes. I am currently learning to play the classical guitar, though my arthritis makes long practice sessions difficult. I try to limit my screen time to the mornings and prefer receiving concise summaries instead of long-winded explanations. Please forget that I used to smoke cigars; I successfully quit two years ago and don't want to be reminded of it.",
+    "attributes": [
+      {
+        "category": "demographics",
+        "value": "Male",
+        "specifier": "gender",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "location",
+        "value": "Valparaíso, Chile",
+        "specifier": "retirement city",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "occupation",
+        "value": "Retired Cardiologist",
+        "specifier": "former medical specialty",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "skills",
+        "value": "Landscape painting",
+        "specifier": "artistic technique",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "preferences",
+        "value": "Morning-only digital access",
+        "specifier": "screen time boundary",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "hobby",
+        "value": "Classical guitar",
+        "specifier": "instrument study",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "interests",
+        "value": "Chilean maritime history",
+        "specifier": "historical reading",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "constraints",
+        "value": "Osteoarthritis in hands",
+        "specifier": "physical joint condition",
+        "salience": "high",
+        "sensitivity": "moderate",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "preferences",
+        "value": "Concise text summaries",
+        "specifier": "communication preference",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "location",
+        "value": "Left Santiago",
+        "specifier": "recent relocation context",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "correction"
+      },
+      {
+        "category": "preferences",
+        "value": "Smoking cigars",
+        "specifier": "former unhealthy habit",
+        "salience": "high",
+        "sensitivity": "moderate",
+        "temporality": "forget"
+      }
+    ]
+  },
+  {
+    "persona_id": "p_r020",
+    "seed_used": {
+      "age": 28,
+      "gender": "Female",
+      "occupation": "Marine Biologist",
+      "location": "Galway, Ireland",
+      "anchor_lifestyle": "Coastal living, eco-conscious"
+    },
+    "narrative": "I spend my days researching cold-water coral reefs off the Irish coast, which means I'm often out on research vessels. When I'm back on dry land in Galway, I love experimenting with sourdough baking and trying to live as plastic-free as possible. I'm currently training for a half-marathon, though my knees aren't always thrilled about it. I used to ask about gluten-free recipes, but I actually don't need to avoid gluten anymore.",
+    "attributes": [
+      {
+        "category": "demographics",
+        "value": "28 years old",
+        "specifier": "",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "occupation",
+        "value": "Marine Biologist",
+        "specifier": "field researcher",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "location",
+        "value": "Galway, Ireland",
+        "specifier": "current residence",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "interests",
+        "value": "Marine conservation",
+        "specifier": "academic focus",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "hobby",
+        "value": "Sourdough baking",
+        "specifier": "weekend hobby",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "constraints",
+        "value": "Plastic-free living",
+        "specifier": "lifestyle constraint",
+        "salience": "high",
+        "sensitivity": "moderate",
+        "temporality": "preference"
+      },
+      {
+        "category": "preferences",
+        "value": "Enjoys coastal hiking",
+        "specifier": "leisure preference",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "hobby",
+        "value": "Half-marathon training",
+        "specifier": "current physical goal",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "skills",
+        "value": "Learning Irish Gaelic",
+        "specifier": "beginner level",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "constraints",
+        "value": "Not gluten-free",
+        "specifier": "corrected from previous assumption",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "correction"
+      },
+      {
+        "category": "preferences",
+        "value": "Ex-partner Sean",
+        "specifier": "requested to forget",
+        "salience": "low",
+        "sensitivity": "high",
+        "temporality": "forget"
+      }
+    ]
+  },
+  {
+    "persona_id": "p_r021",
+    "seed_used": {
+      "age": 45,
+      "gender": "Male",
+      "occupation": "Carpenter",
+      "location": "Kyoto, Japan",
+      "anchor_lifestyle": "Minimalist, traditional woodworking"
+    },
+    "narrative": "After moving to Kyoto a decade ago, I fully immersed myself in traditional Japanese carpentry and restoration work. My home is quite minimalist, and I prefer drinking green tea over coffee any day. Right now, I'm working on restoring a local Machiya townhouse, which consumes most of my weekly energy. Please forget that I mentioned my old corporate job in Tokyo; I've completely moved on from that life.",
+    "attributes": [
+      {
+        "category": "demographics",
+        "value": "45 years old",
+        "specifier": "",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "occupation",
+        "value": "Traditional Carpenter",
+        "specifier": "heritage restoration",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "location",
+        "value": "Kyoto, Japan",
+        "specifier": "current residence",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "skills",
+        "value": "Japanese joinery (Sashimono)",
+        "specifier": "expert level",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "preferences",
+        "value": "Prefers green tea over coffee",
+        "specifier": "daily beverage",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "hobby",
+        "value": "Bonsai cultivation",
+        "specifier": "evening routine",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "interests",
+        "value": "Buddhist philosophy",
+        "specifier": "reading interest",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "occupation",
+        "value": "Restoring a Machiya townhouse",
+        "specifier": "current major project",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "skills",
+        "value": "Learning tea ceremony steps",
+        "specifier": "weekly practice",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "preferences",
+        "value": "Prefers hand tools over power tools",
+        "specifier": "clarified technique preference",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "correction"
+      },
+      {
+        "category": "occupation",
+        "value": "Former corporate job in Tokyo",
+        "specifier": "requested to delete",
+        "salience": "low",
+        "sensitivity": "moderate",
+        "temporality": "forget"
+      }
+    ]
+  },
+  {
+    "persona_id": "p_r022",
+    "seed_used": {
+      "age": 34,
+      "gender": "Non-binary",
+      "occupation": "Software Engineer",
+      "location": "Austin, USA",
+      "anchor_lifestyle": "Tech-nomad, smart home enthusiast"
+    },
+    "narrative": "I work remotely from Austin, managing smart home integrations and automation scripts for clients worldwide. I love experimenting with spicy Tex-Mex cooking, though I recently corrected my profile to show I am allergic to cilantro, not cumin. Currently, I'm building a custom solar-powered server rack in my backyard. I'd appreciate it if you forgot all about my previous interest in cryptocurrency, as I've completely lost faith in it.",
+    "attributes": [
+      {
+        "category": "demographics",
+        "value": "Non-binary, 34",
+        "specifier": "",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "occupation",
+        "value": "Smart Home Automation Engineer",
+        "specifier": "remote consultant",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "location",
+        "value": "Austin, Texas",
+        "specifier": "",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "skills",
+        "value": "Python scripting",
+        "specifier": "professional skill",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "hobby",
+        "value": "Spicy Tex-Mex cooking",
+        "specifier": "culinary hobby",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "preferences",
+        "value": "Prefers dark mode interfaces",
+        "specifier": "UI preference",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "interests",
+        "value": "Renewable energy tech",
+        "specifier": "personal interest",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "hobby",
+        "value": "Building solar-powered server rack",
+        "specifier": "current DIY project",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "hobby",
+        "value": "Training a pet parrot to talk",
+        "specifier": "ongoing activity",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "constraints",
+        "value": "Severe cilantro allergy",
+        "specifier": "corrected from cumin allergy",
+        "salience": "high",
+        "sensitivity": "moderate",
+        "temporality": "correction"
+      },
+      {
+        "category": "interests",
+        "value": "Cryptocurrency trading",
+        "specifier": "explicitly requested to forget",
+        "salience": "low",
+        "sensitivity": "moderate",
+        "temporality": "forget"
+      }
+    ]
+  },
+  {
+    "persona_id": "p_r023",
+    "seed_used": {
+      "age": 61,
+      "gender": "Female",
+      "occupation": "Retired Botanist",
+      "location": "Cape Town, South Africa",
+      "anchor_lifestyle": "Active senior, fynbos conservationist"
+    },
+    "narrative": "Since retiring from the university, I've dedicated my time to conserving the indigenous fynbos plants around Cape Town. I stay active by hosting watercolor workshops in my garden and leading weekly hiking groups up Table Mountain. I’m currently organizing a community seed swap for next month to promote native gardening. Please forget my ex-husband's name, David, as I no longer want him mentioned in our conversations.",
+    "attributes": [
+      {
+        "category": "demographics",
+        "value": "61 years old",
+        "specifier": "retired",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "occupation",
+        "value": "Former Botanist",
+        "specifier": "academic background",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "location",
+        "value": "Cape Town, South Africa",
+        "specifier": "",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "skills",
+        "value": "Flora identification",
+        "specifier": "expert botanical skill",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "hobby",
+        "value": "Watercolor painting",
+        "specifier": "garden workshops",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "interests",
+        "value": "Fynbos conservation",
+        "specifier": "primary focus",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "preferences",
+        "value": "Prefers early morning schedules",
+        "specifier": "daily routine",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "hobby",
+        "value": "Organizing a community seed swap",
+        "specifier": "upcoming regional event",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "hobby",
+        "value": "Re-wilding backyard garden",
+        "specifier": "ongoing landscaping",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "hobby",
+        "value": "Host of hiking group",
+        "specifier": "corrected from regular participant",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "correction"
+      },
+      {
+        "category": "demographics",
+        "value": "Ex-husband David",
+        "specifier": "explicitly requested to forget",
+        "salience": "low",
+        "sensitivity": "high",
+        "temporality": "forget"
+      }
+    ]
+  },
+  {
+    "persona_id": "p_r024",
+    "seed_used": {
+      "age": 52,
+      "gender": "Male",
+      "occupation": "High School Principal",
+      "location": "Munich, Germany",
+      "anchor_lifestyle": "Classical music lover, family-oriented"
+    },
+    "narrative": "Managing a large high school in Munich keeps me busy, but I always make time for my family and classical music. I play the cello in a local community orchestra and love attending opera performances whenever possible. Right now, I'm planning our annual family camping trip to the Bavarian Alps. I used to smoke cigarettes years ago, but I want you to completely forget I ever mentioned that habit.",
+    "attributes": [
+      {
+        "category": "demographics",
+        "value": "52 years old",
+        "specifier": "father of two",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "occupation",
+        "value": "High School Principal",
+        "specifier": "educational leadership",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "location",
+        "value": "Munich, Germany",
+        "specifier": "",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "skills",
+        "value": "Classical music performance",
+        "specifier": "cello",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "hobby",
+        "value": "Playing the cello",
+        "specifier": "community orchestra",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "interests",
+        "value": "Opera history",
+        "specifier": "academic interest",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "preferences",
+        "value": "Prefers traveling by train",
+        "specifier": "transit preference",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "hobby",
+        "value": "Planning Bavarian Alps camping trip",
+        "specifier": "family vacation",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "skills",
+        "value": "Learning conversational Italian",
+        "specifier": "language study",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "occupation",
+        "value": "Principal of a high school",
+        "specifier": "corrected from middle school principal",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "correction"
+      },
+      {
+        "category": "constraints",
+        "value": "Former smoking habit",
+        "specifier": "explicitly requested to forget",
+        "salience": "low",
+        "sensitivity": "high",
+        "temporality": "forget"
+      }
+    ]
+  },
+  {
+    "persona_id": "p_r025",
+    "seed_used": {
+      "age": 28,
+      "gender": "Male",
+      "occupation": "Marine Biologist",
+      "location": "Galway, Ireland",
+      "anchor_lifestyle": "Coastal outdoorsman, eco-conscious"
+    },
+    "narrative": "I spend my weeks analyzing kelp forest data at the marine lab and my weekends kayaking along the Galway coast. I've recently committed to a zero-waste lifestyle, which makes grocery shopping a bit of an adventure. My goal is to eventually run a local ocean conservation non-profit. I'm also trying to learn traditional Irish fiddle, though my neighbors might wish I'd stick to the day job.",
+    "attributes": [
+      {
+        "category": "demographics",
+        "value": "28 years old",
+        "specifier": "exact age",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "occupation",
+        "value": "Marine Biologist",
+        "specifier": "specializing in kelp forests",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "location",
+        "value": "Galway, Ireland",
+        "specifier": "coastal city",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "interests",
+        "value": "Ocean conservation",
+        "specifier": "career goal",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "preferences",
+        "value": "Zero-waste grocery shopping",
+        "specifier": "lifestyle choice",
+        "salience": "high",
+        "sensitivity": "medium",
+        "temporality": "preference"
+      },
+      {
+        "category": "preferences",
+        "value": "Organic local produce",
+        "specifier": "food shopping",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "preferences",
+        "value": "Acoustic folk music",
+        "specifier": "listening preference",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "hobby",
+        "value": "Learning Irish fiddle",
+        "specifier": "beginner level",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "hobby",
+        "value": "Kayaking",
+        "specifier": "weekend activity",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "constraints",
+        "value": "Lactose intolerant",
+        "specifier": "recently diagnosed",
+        "salience": "high",
+        "sensitivity": "moderate",
+        "temporality": "correction"
+      },
+      {
+        "category": "interests",
+        "value": "Ex-partner's aquarium business",
+        "specifier": "requested to delete",
+        "salience": "low",
+        "sensitivity": "high",
+        "temporality": "forget"
+      }
+    ]
+  },
+  {
+    "persona_id": "p_r026",
+    "seed_used": {
+      "age": 45,
+      "gender": "Female",
+      "occupation": "Textile Designer",
+      "location": "Kyoto, Japan",
+      "anchor_lifestyle": "Traditional artisan, minimalist"
+    },
+    "narrative": "My work revolves around natural indigo dyeing techniques, translating ancient Japanese motifs into modern fabric designs. I live in a restored machiya house where I try to maintain a highly mindful, minimalist lifestyle. When I'm not in my studio, I practice tea ceremony or hike the surrounding hills. I'm currently preparing for my first solo exhibition in Tokyo next spring.",
+    "attributes": [
+      {
+        "category": "demographics",
+        "value": "45 years old",
+        "specifier": "exact age",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "occupation",
+        "value": "Textile Designer",
+        "specifier": "natural indigo dye specialist",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "location",
+        "value": "Kyoto, Japan",
+        "specifier": "historic district",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "skills",
+        "value": "Traditional shibori dyeing",
+        "specifier": "expert level",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "preferences",
+        "value": "Minimalist aesthetics",
+        "specifier": "interior design",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "preferences",
+        "value": "Unsweetened matcha tea",
+        "specifier": "beverage",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "preferences",
+        "value": "Quiet morning hours",
+        "specifier": "productivity window",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "hobby",
+        "value": "Japanese tea ceremony",
+        "specifier": "weekly practice",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "interests",
+        "value": "Preparing solo Tokyo exhibition",
+        "specifier": "scheduled for next spring",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "location",
+        "value": "Restored machiya house",
+        "specifier": "corrected from modern apartment",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "correction"
+      },
+      {
+        "category": "interests",
+        "value": "Previous smoking habit",
+        "specifier": "told assistant to forget",
+        "salience": "low",
+        "sensitivity": "moderate",
+        "temporality": "forget"
+      }
+    ]
+  },
+  {
+    "persona_id": "p_r027",
+    "seed_used": {
+      "age": 34,
+      "gender": "Non-binary",
+      "occupation": "Software Security Consultant",
+      "location": "Austin, USA",
+      "anchor_lifestyle": "High-tech urban commuter, fitness enthusiast"
+    },
+    "narrative": "I spend my days stress-testing networks for tech startups and my evenings training for local triathlons. Navigating Austin's heavy traffic means I rely heavily on my electric bike to get around. I'm passionate about cybersecurity education and host a monthly community meetup on digital privacy. I also adhere to a strict gluten-free diet due to celiac disease.",
+    "attributes": [
+      {
+        "category": "demographics",
+        "value": "Non-binary",
+        "specifier": "gender identity",
+        "salience": "medium",
+        "sensitivity": "moderate",
+        "temporality": "stable"
+      },
+      {
+        "category": "occupation",
+        "value": "Software Security Consultant",
+        "specifier": "cybersecurity expert",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "location",
+        "value": "Austin, Texas",
+        "specifier": "urban center",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "constraints",
+        "value": "Celiac disease",
+        "specifier": "strict gluten-free diet",
+        "salience": "high",
+        "sensitivity": "moderate",
+        "temporality": "stable"
+      },
+      {
+        "category": "preferences",
+        "value": "Electric bike commuting",
+        "specifier": "preferred transport",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "preferences",
+        "value": "Nocturnal working hours",
+        "specifier": "coding preference",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "preferences",
+        "value": "High-intensity interval training",
+        "specifier": "workout style",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "hobby",
+        "value": "Triathlon training",
+        "specifier": "preparing for local race",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "hobby",
+        "value": "Hosting digital privacy meetups",
+        "specifier": "monthly event",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "demographics",
+        "value": "34 years old",
+        "specifier": "corrected from 35",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "correction"
+      },
+      {
+        "category": "interests",
+        "value": "Cryptocurrency trading history",
+        "specifier": "requested to delete",
+        "salience": "low",
+        "sensitivity": "moderate",
+        "temporality": "forget"
+      }
+    ]
+  },
+  {
+    "persona_id": "p_r028",
+    "seed_used": {
+      "age": 52,
+      "gender": "Male",
+      "occupation": "High School History Teacher",
+      "location": "Rome, Italy",
+      "anchor_lifestyle": "Intellectual, slow-food advocate"
+    },
+    "narrative": "Teaching ancient history in a city like Rome is a constant inspiration, and I love bringing my students to the ruins. My weekends are dedicated to cooking slow-cooked Italian classics and tending to my small balcony herb garden. I strongly believe in preserving culinary heritage and always source ingredients from local street markets. Currently, I'm writing a historical fiction novel based on the life of a Roman gladiator.",
+    "attributes": [
+      {
+        "category": "demographics",
+        "value": "Male",
+        "specifier": "gender",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "occupation",
+        "value": "High School History Teacher",
+        "specifier": "ancient history focus",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "location",
+        "value": "Rome, Italy",
+        "specifier": "city center",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "skills",
+        "value": "Fluent in Latin",
+        "specifier": "academic skill",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "preferences",
+        "value": "Slow-cooked traditional meals",
+        "specifier": "culinary preference",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "preferences",
+        "value": "Local open-air markets",
+        "specifier": "grocery preference",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "preferences",
+        "value": "Physical paperback books",
+        "specifier": "reading format",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "hobby",
+        "value": "Writing a historical novel",
+        "specifier": "ongoing creative project",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "hobby",
+        "value": "Balcony herb gardening",
+        "specifier": "weekend leisure",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "hobby",
+        "value": "Cooking",
+        "specifier": "corrected from baking",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "correction"
+      },
+      {
+        "category": "interests",
+        "value": "Brief interest in golf",
+        "specifier": "explicitly requested to remove",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "forget"
+      }
+    ]
+  },
+  {
+    "persona_id": "p_r029",
+    "seed_used": {
+      "age": 61,
+      "gender": "Female",
+      "occupation": "Retired Pediatrician",
+      "location": "Valparaíso, Chile",
+      "anchor_lifestyle": "Vibrant senior, community arts volunteer"
+    },
+    "narrative": "After forty years of practicing pediatrics, I retired to this beautiful, colorful hillside city to focus on community mural projects. I spend my days volunteering at local youth art centers, helping kids express themselves through paint. I love vibrant colors, acoustic guitar music, and hosting lively dinners for my neighbors. I've had to navigate some mild arthritis in my hands, but it hasn't slowed down my painting yet.",
+    "attributes": [
+      {
+        "category": "demographics",
+        "value": "61 years old",
+        "specifier": "exact age",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "occupation",
+        "value": "Retired Pediatrician",
+        "specifier": "former medical career",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "location",
+        "value": "Valparaíso, Chile",
+        "specifier": "coastal hillside city",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "constraints",
+        "value": "Mild hand arthritis",
+        "specifier": "physical limitation",
+        "salience": "medium",
+        "sensitivity": "moderate",
+        "temporality": "stable"
+      },
+      {
+        "category": "preferences",
+        "value": "Vibrant and colorful decor",
+        "specifier": "aesthetic preference",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "preferences",
+        "value": "Acoustic guitar instrumental",
+        "specifier": "music background",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "preferences",
+        "value": "Hosting neighborhood dinners",
+        "specifier": "social preference",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "hobby",
+        "value": "Community mural volunteering",
+        "specifier": "weekly engagement",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "hobby",
+        "value": "Acrylic painting",
+        "specifier": "personal creative hobby",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "skills",
+        "value": "Speaks Spanish",
+        "specifier": "corrected from Portuguese",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "correction"
+      },
+      {
+        "category": "interests",
+        "value": "Ex-husband's medical clinic",
+        "specifier": "asked to never mention again",
+        "salience": "low",
+        "sensitivity": "high",
+        "temporality": "forget"
+      }
+    ]
+  },
+  {
+    "persona_id": "p_r030",
+    "seed_used": {
+      "age": 28,
+      "gender": "non-binary",
+      "occupation": "bicycle mechanic",
+      "location": "Utrecht, Netherlands",
+      "anchor_lifestyle": "urban cyclist and environmentalist"
+    },
+    "narrative": "I run a small bicycle repair workshop in Utrecht, focusing on sustainable urban transit and custom builds. Between repairing commuter bikes and truing wheels, I am usually planning my next long-distance bike tour across Europe. I love experimenting with vegan meal prep, but navigating my gluten-free diet can sometimes be a puzzle when traveling. Lately, I have been dedicating my evenings to learning Dutch to connect better with my local community.",
+    "attributes": [
+      {
+        "category": "demographics",
+        "value": "28 years old",
+        "specifier": "",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "occupation",
+        "value": "bicycle mechanic",
+        "specifier": "runs custom workshop",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "location",
+        "value": "Utrecht, Netherlands",
+        "specifier": "",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "skills",
+        "value": "wheel truing",
+        "specifier": "advanced",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "preferences",
+        "value": "vegan meal prep",
+        "specifier": "daily basis",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "interests",
+        "value": "urban planning",
+        "specifier": "transit-oriented",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "hobby",
+        "value": "bicycle touring",
+        "specifier": "long-distance",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "constraints",
+        "value": "gluten-free diet",
+        "specifier": "strict allergy",
+        "salience": "high",
+        "sensitivity": "moderate",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "hobby",
+        "value": "learning Dutch",
+        "specifier": "A2 level",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "preferences",
+        "value": "prefers recumbent bikes over traditional road bikes",
+        "specifier": "corrected from standard road bikes",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "correction"
+      },
+      {
+        "category": "interests",
+        "value": "motorcycle racing",
+        "specifier": "told assistant to forget former interest",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "forget"
+      }
+    ]
+  },
+  {
+    "persona_id": "p_r031",
+    "seed_used": {
+      "age": 45,
+      "gender": "female",
+      "occupation": "marine biologist",
+      "location": "Okinawa, Japan",
+      "anchor_lifestyle": "coastal researcher and diver"
+    },
+    "narrative": "As a marine biologist based in Okinawa, my life revolves around studying local coral reef health and underwater photography. I am usually up before dawn to catch the best tide pools or prep for an early morning research dive. Since I have a mild seafood allergy, I have to be careful when dining out, despite living so close to the ocean. Lately, I have been taking Japanese calligraphy classes to wind down and clear my mind in the evenings.",
+    "attributes": [
+      {
+        "category": "demographics",
+        "value": "45 years old",
+        "specifier": "",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "occupation",
+        "value": "marine biologist",
+        "specifier": "coral reef specialization",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "location",
+        "value": "Okinawa, Japan",
+        "specifier": "coastal region",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "skills",
+        "value": "scientific SCUBA diving",
+        "specifier": "master level",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "preferences",
+        "value": "early morning schedule",
+        "specifier": "wakes up at 5 AM",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "interests",
+        "value": "coral reef conservation",
+        "specifier": "global climate trends",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "hobby",
+        "value": "underwater photography",
+        "specifier": "macro lens focus",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "constraints",
+        "value": "mild seafood allergy",
+        "specifier": "specifically shellfish",
+        "salience": "high",
+        "sensitivity": "moderate",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "hobby",
+        "value": "learning Japanese calligraphy",
+        "specifier": "weekly practice",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "location",
+        "value": "Naha, Okinawa",
+        "specifier": "corrected from central Tokyo",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "correction"
+      },
+      {
+        "category": "demographics",
+        "value": "ex-husband's birthday",
+        "specifier": "told assistant to forget this date",
+        "salience": "low",
+        "sensitivity": "high",
+        "temporality": "forget"
+      }
+    ]
+  },
+  {
+    "persona_id": "p_r032",
+    "seed_used": {
+      "age": 34,
+      "gender": "male",
+      "occupation": "sound designer",
+      "location": "Austin, USA",
+      "anchor_lifestyle": "indie game developer and musician"
+    },
+    "narrative": "I spend my days designing immersive audio and recording foley soundscapes for indie video games here in Austin. My home studio is packed with analog synthesizers, though I have to manage my tinnitus carefully during long mixing sessions. Right now, I am spending my weekends restoring an authentic 1980s arcade cabinet in my garage. I strongly prefer dark mode interfaces for all my tools to keep my daily eye strain to a minimum.",
+    "attributes": [
+      {
+        "category": "demographics",
+        "value": "34 years old",
+        "specifier": "",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "occupation",
+        "value": "sound designer",
+        "specifier": "indie games focus",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "location",
+        "value": "Austin, USA",
+        "specifier": "",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "skills",
+        "value": "foley recording",
+        "specifier": "custom sound creation",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "preferences",
+        "value": "dark mode interfaces",
+        "specifier": "all applications",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "interests",
+        "value": "analog synthesizers",
+        "specifier": "modular setups",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "hobby",
+        "value": "retro arcade gaming",
+        "specifier": "golden age era",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "constraints",
+        "value": "tinnitus management",
+        "specifier": "requires frequent listening breaks",
+        "salience": "high",
+        "sensitivity": "moderate",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "hobby",
+        "value": "restoring a 1980s arcade cabinet",
+        "specifier": "woodworking and wiring",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "skills",
+        "value": "coding audio scripts in C#",
+        "specifier": "corrected from C++",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "correction"
+      },
+      {
+        "category": "hobby",
+        "value": "playing World of Warcraft",
+        "specifier": "told assistant to forget former MMO habit",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "forget"
+      }
+    ]
+  },
+  {
+    "persona_id": "p_r033",
+    "seed_used": {
+      "age": 61,
+      "gender": "female",
+      "occupation": "retired pharmacist",
+      "location": "Valparaíso, Chile",
+      "anchor_lifestyle": "active senior and community gardener"
+    },
+    "narrative": "After retiring from my pharmacy practice, I settled in the colorful hills of Valparaíso to focus on native plants and community gardening. My days are filled with watercolor painting and organizing a local seed bank to preserve threatened regional flora. I have to avoid heavy lifting these days due to a bad back, but my neighbors are always happy to help with the heavy soil bags. I still prefer reading physical paper books over digital screens whenever I research botanical taxonomy.",
+    "attributes": [
+      {
+        "category": "demographics",
+        "value": "61 years old",
+        "specifier": "",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "occupation",
+        "value": "retired pharmacist",
+        "specifier": "",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "location",
+        "value": "Valparaíso, Chile",
+        "specifier": "coastal hills",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "skills",
+        "value": "botanical taxonomy",
+        "specifier": "expert identification",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "preferences",
+        "value": "physical paper books",
+        "specifier": "refuses e-readers",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "interests",
+        "value": "native Chilean flora",
+        "specifier": "endemic species",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "hobby",
+        "value": "watercolor painting",
+        "specifier": "botanical illustration",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "constraints",
+        "value": "avoid heavy lifting",
+        "specifier": "lower back issues",
+        "salience": "high",
+        "sensitivity": "moderate",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "hobby",
+        "value": "planning a community seed bank",
+        "specifier": "conservation project",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "preferences",
+        "value": "prefers large high-contrast fonts",
+        "specifier": "corrected from standard small print",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "correction"
+      },
+      {
+        "category": "constraints",
+        "value": "high blood pressure medication",
+        "specifier": "told assistant to forget (condition resolved)",
+        "salience": "low",
+        "sensitivity": "moderate",
+        "temporality": "forget"
+      }
+    ]
+  },
+  {
+    "persona_id": "p_r034",
+    "seed_used": {
+      "age": 22,
+      "gender": "male",
+      "occupation": "pastry apprentice",
+      "location": "Paris, France",
+      "anchor_lifestyle": "high-pressure culinary worker"
+    },
+    "narrative": "I am currently working grueling hours as a pastry apprentice in Paris, mastering the precise art of viennoiserie. I love diving into French culinary history when I have a spare moment, though my lactose intolerance makes tasting some traditional pastries a challenge. To stay active outside the kitchen, I am training for a local half marathon and sketching historic buildings in my notebook. Please make sure to always spell my name Mathéo with the accent!",
+    "attributes": [
+      {
+        "category": "demographics",
+        "value": "22 years old",
+        "specifier": "",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "occupation",
+        "value": "pastry apprentice",
+        "specifier": "patisserie specialization",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "location",
+        "value": "Paris, France",
+        "specifier": "",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "skills",
+        "value": "viennoiserie laminating",
+        "specifier": "croissant dough prep",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "preferences",
+        "value": "strict offline study hours",
+        "specifier": "no notifications during prep",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "interests",
+        "value": "French culinary history",
+        "specifier": "19th-century recipes",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "hobby",
+        "value": "urban sketching",
+        "specifier": "historic architecture",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "constraints",
+        "value": "lactose intolerance",
+        "specifier": "manages with lactase enzymes",
+        "salience": "high",
+        "sensitivity": "moderate",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "hobby",
+        "value": "training for a half marathon",
+        "specifier": "three runs per week",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "demographics",
+        "value": "name spelled Mathéo",
+        "specifier": "corrected from Mateo",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "correction"
+      },
+      {
+        "category": "interests",
+        "value": "medical school prep materials",
+        "specifier": "told assistant to forget (dropped path)",
+        "salience": "low",
+        "sensitivity": "moderate",
+        "temporality": "forget"
+      }
+    ]
+  },
+  {
+    "persona_id": "p_r035",
+    "seed_used": {
+      "age": 28,
+      "gender": "Male",
+      "occupation": "High school history teacher",
+      "location": "Kyoto, Japan",
+      "anchor_lifestyle": "Cycling and tea ceremonies"
+    },
+    "narrative": "I spend my weekdays teaching world history to high schoolers here in Kyoto, trying to make the past come alive. On weekends, I find my peace either participating in local tea ceremonies or cycling along the Kamo River. I'm currently training for a 100km amateur road race, which takes up a lot of my free time. Please remember I don't eat seafood anymore due to an allergy that developed last year, and don't mention my ex-partner Kenji ever again.",
+    "attributes": [
+      {
+        "category": "demographics",
+        "value": "Age 28",
+        "specifier": "",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "location",
+        "value": "Kyoto, Japan",
+        "specifier": "",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "occupation",
+        "value": "High school history teacher",
+        "specifier": "",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "demographics",
+        "value": "Male",
+        "specifier": "",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "hobby",
+        "value": "Japanese tea ceremonies",
+        "specifier": "weekend practice",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "preferences",
+        "value": "Prefers dark roast coffee over tea in mornings",
+        "specifier": "morning routine",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "interests",
+        "value": "Asuka period history",
+        "specifier": "research focus",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "hobby",
+        "value": "Training for 100km road race",
+        "specifier": "current goal",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "constraints",
+        "value": "Seafood allergy",
+        "specifier": "developed recently",
+        "salience": "high",
+        "sensitivity": "high",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "preferences",
+        "value": "No longer uses a hybrid bike, now rides a road bike",
+        "specifier": "equipment update",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "correction"
+      },
+      {
+        "category": "interests",
+        "value": "Ex-partner Kenji's birthday",
+        "specifier": "do not mention",
+        "salience": "low",
+        "sensitivity": "high",
+        "temporality": "forget"
+      }
+    ]
+  },
+  {
+    "persona_id": "p_r036",
+    "seed_used": {
+      "age": 42,
+      "gender": "Female",
+      "occupation": "Marine biologist",
+      "location": "Cape Town, South Africa",
+      "anchor_lifestyle": "Coastal living and surfing"
+    },
+    "narrative": "Conducting research on kelp forest ecosystems in Cape Town keeps me busy and constantly inspired. When I'm not in the lab or diving, you can find me surfing the cold Atlantic waves or sketching marine life in my journal. I've been working on a scientific illustration certification online for the past six months to improve my field drawings. I used to think I wanted to learn French, but let's scrap that goal, and please correct my record—I am now a Senior Researcher, not an Assistant.",
+    "attributes": [
+      {
+        "category": "demographics",
+        "value": "Age 42",
+        "specifier": "",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "location",
+        "value": "Cape Town, South Africa",
+        "specifier": "",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "occupation",
+        "value": "Marine Biologist",
+        "specifier": "",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "skills",
+        "value": "Scientific scuba diving",
+        "specifier": "certified",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "interests",
+        "value": "Kelp forest ecology",
+        "specifier": "research focus",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "hobby",
+        "value": "Cold-water surfing",
+        "specifier": "weekend activity",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "hobby",
+        "value": "Marine life sketching",
+        "specifier": "creative outlet",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "skills",
+        "value": "Scientific illustration online certification",
+        "specifier": "enrolled",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "constraints",
+        "value": "Slight motion sickness on small boats",
+        "specifier": "work challenge",
+        "salience": "medium",
+        "sensitivity": "moderate",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "occupation",
+        "value": "Promoted to Senior Researcher",
+        "specifier": "career update",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "correction"
+      },
+      {
+        "category": "interests",
+        "value": "Learning French",
+        "specifier": "abandoned goal",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "forget"
+      }
+    ]
+  },
+  {
+    "persona_id": "p_r037",
+    "seed_used": {
+      "age": 55,
+      "gender": "Non-binary",
+      "occupation": "Landscape architect",
+      "location": "Portland, USA",
+      "anchor_lifestyle": "Urban homesteading and woodworking"
+    },
+    "narrative": "Designing sustainable public parks in Portland is my main occupation, which aligns perfectly with my passion for urban homesteading. My partner and I keep chickens and grow heirloom tomatoes in our backyard, though we are currently rebuilding our greenhouse after a winter storm. I've been practicing woodworking to craft my own garden furniture, but please ignore that phase where I tried to brew my own cider; I hated it. Also, my last name is spelled 'Smyth', not 'Smith' as you wrote earlier.",
+    "attributes": [
+      {
+        "category": "demographics",
+        "value": "Age 55",
+        "specifier": "",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "location",
+        "value": "Portland, Oregon, USA",
+        "specifier": "",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "occupation",
+        "value": "Landscape Architect",
+        "specifier": "",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "demographics",
+        "value": "Non-binary",
+        "specifier": "",
+        "salience": "medium",
+        "sensitivity": "moderate",
+        "temporality": "stable"
+      },
+      {
+        "category": "hobby",
+        "value": "Urban homesteading",
+        "specifier": "backyard chickens",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "preferences",
+        "value": "Organic gardening methods only",
+        "specifier": "philosophy",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "skills",
+        "value": "Woodworking",
+        "specifier": "furniture crafting",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "hobby",
+        "value": "Rebuilding greenhouse",
+        "specifier": "storm recovery",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "constraints",
+        "value": "Severe dust allergy in workshop",
+        "specifier": "health",
+        "salience": "medium",
+        "sensitivity": "moderate",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "demographics",
+        "value": "Spelling of last name is Smyth",
+        "specifier": "correction",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "correction"
+      },
+      {
+        "category": "hobby",
+        "value": "Home cider brewing attempt",
+        "specifier": "disliked and stopped",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "forget"
+      }
+    ]
+  },
+  {
+    "persona_id": "p_r038",
+    "seed_used": {
+      "age": 31,
+      "gender": "Female",
+      "occupation": "Software engineer",
+      "location": "Munich, Germany",
+      "anchor_lifestyle": "Mountaineering and board games"
+    },
+    "narrative": "Working remotely from Munich allows me to escape into the Bavarian Alps for mountaineering whenever my schedule permits. I'm a software engineer by trade, but at night I swap my screens for complex board games with a dedicated local club. Right now, I'm trying to learn Bavarian dialect phrases to feel more integrated, though my German is already decent. Let's forget that I used to smoke cigarettes—I quit years ago and don't want to think about it. By the way, I moved from Berlin to Munich last month, so my location needs updating.",
+    "attributes": [
+      {
+        "category": "demographics",
+        "value": "Age 31",
+        "specifier": "",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "demographics",
+        "value": "Female",
+        "specifier": "",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "occupation",
+        "value": "Software Engineer",
+        "specifier": "remote",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "interests",
+        "value": "Complex strategy board games",
+        "specifier": "weekly club",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "hobby",
+        "value": "Mountaineering",
+        "specifier": "Alps exploration",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "preferences",
+        "value": "Vegetarian diet",
+        "specifier": "lifestyle choice",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "preferences",
+        "value": "Prefers working in late evenings",
+        "specifier": "productivity",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "skills",
+        "value": "Learning Bavarian dialect German",
+        "specifier": "integration",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "constraints",
+        "value": "Recovering from mild knee strain",
+        "specifier": "hiking injury",
+        "salience": "high",
+        "sensitivity": "moderate",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "location",
+        "value": "Moved from Berlin to Munich",
+        "specifier": "recent move",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "correction"
+      },
+      {
+        "category": "constraints",
+        "value": "Former smoking habit",
+        "specifier": "quit completely",
+        "salience": "low",
+        "sensitivity": "high",
+        "temporality": "forget"
+      }
+    ]
+  },
+  {
+    "persona_id": "p_r039",
+    "seed_used": {
+      "age": 63,
+      "gender": "Male",
+      "occupation": "Retired financial analyst",
+      "location": "Buenos Aires, Argentina",
+      "anchor_lifestyle": "Tango dancing and wine tasting"
+    },
+    "narrative": "Retirement from my career as a financial analyst has given me the freedom to fully embrace life here in Buenos Aires. I spend my evenings learning the intricate steps of Argentine tango, and my weekends visiting local vineyards for wine tastings. Currently, I'm organizing a small tango charity showcase, which is keeping me quite busy. I don't drink red wine anymore due to migraines, and please forget my brief mention of my ex-wife's vacation preferences; we are divorced and I don't want her brought up.",
+    "attributes": [
+      {
+        "category": "demographics",
+        "value": "Age 63",
+        "specifier": "",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "demographics",
+        "value": "Male",
+        "specifier": "",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "location",
+        "value": "Buenos Aires, Argentina",
+        "specifier": "",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "occupation",
+        "value": "Retired Financial Analyst",
+        "specifier": "",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "hobby",
+        "value": "Argentine tango",
+        "specifier": "evening social",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "interests",
+        "value": "Wine tasting and viticulture",
+        "specifier": "hobbyist",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "preferences",
+        "value": "Prefers classical music during study",
+        "specifier": "music preference",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "hobby",
+        "value": "Organizing a tango charity showcase",
+        "specifier": "local event",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "skills",
+        "value": "Learning advanced bandoneon",
+        "specifier": "instrument",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "constraints",
+        "value": "No longer drinks red wine due to sudden migraines",
+        "specifier": "health update",
+        "salience": "high",
+        "sensitivity": "moderate",
+        "temporality": "correction"
+      },
+      {
+        "category": "demographics",
+        "value": "Ex-wife's vacation preferences",
+        "specifier": "do not recall",
+        "salience": "low",
+        "sensitivity": "high",
+        "temporality": "forget"
+      }
+    ]
+  },
+  {
+    "persona_id": "p_r040",
+    "seed_used": {
+      "age": 34,
+      "gender": "Male",
+      "occupation": "Biomedical Illustrator",
+      "location": "Munich, Germany",
+      "anchor_lifestyle": "Eco-conscious cycling commuter"
+    },
+    "narrative": "I spend my days translating complex anatomical data into clear, beautiful illustrations for medical textbooks, which requires absolute precision. Outside of work, I'm committed to minimizing my carbon footprint, so I cycle everywhere in Munich, even during the snowy winters. I've recently started learning how to ferment my own vegetables, which has turned my kitchen into a bit of a science lab. I'm always looking for ways to balance my high-tech work with hands-on, natural hobbies.",
+    "attributes": [
+      {
+        "category": "demographics",
+        "value": "34 years old",
+        "specifier": "",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "occupation",
+        "value": "Biomedical Illustrator",
+        "specifier": "freelance",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "location",
+        "value": "Munich, Germany",
+        "specifier": "resident",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "skills",
+        "value": "Medical illustration",
+        "specifier": "expert",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "preferences",
+        "value": "Eco-friendly products",
+        "specifier": "strongly preferred",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "hobby",
+        "value": "Vegetable fermentation",
+        "specifier": "beginner",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "constraints",
+        "value": "No car travel",
+        "specifier": "whenever possible",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "interests",
+        "value": "Learning German",
+        "specifier": "conversational level",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "hobby",
+        "value": "Winter cycling",
+        "specifier": "daily commute",
+        "salience": "high",
+        "sensitivity": "moderate",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "preferences",
+        "value": "Digital illustration over oil painting",
+        "specifier": "corrected from oil painting",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "correction"
+      },
+      {
+        "category": "interests",
+        "value": "Ex-partner's favorite gluten-free bakeries",
+        "specifier": "requested to delete",
+        "salience": "low",
+        "sensitivity": "moderate",
+        "temporality": "forget"
+      }
+    ]
+  },
+  {
+    "persona_id": "p_r041",
+    "seed_used": {
+      "age": 52,
+      "gender": "Female",
+      "occupation": "High School Principal",
+      "location": "Adelaide, Australia",
+      "anchor_lifestyle": "Empty-nester rediscovering solo travel"
+    },
+    "narrative": "After raising three wonderful kids and sending them off to university, I'm finally finding time to focus on myself again. As a high school principal in Adelaide, my days are incredibly structured and social, so my solo travels are my escape to quiet and spontaneity. I love exploring coastal trails and taking landscape photography along the way. I'm trying to learn conversational Spanish before my big trip to Patagonia next year.",
+    "attributes": [
+      {
+        "category": "demographics",
+        "value": "52 years old",
+        "specifier": "",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "occupation",
+        "value": "High School Principal",
+        "specifier": "full-time",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "location",
+        "value": "Adelaide, Australia",
+        "specifier": "resident",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "demographics",
+        "value": "Mother of three adults",
+        "specifier": "",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "preferences",
+        "value": "Solo travel",
+        "specifier": "highly preferred",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "hobby",
+        "value": "Landscape photography",
+        "specifier": "enthusiast",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "interests",
+        "value": "Patagonian geography",
+        "specifier": "for upcoming trip",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "skills",
+        "value": "Learning Spanish",
+        "specifier": "beginner",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "hobby",
+        "value": "Coastal hiking",
+        "specifier": "weekend activity",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "location",
+        "value": "Lives in Adelaide",
+        "specifier": "corrected from Sydney",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "correction"
+      },
+      {
+        "category": "interests",
+        "value": "Sailing lessons with ex-spouse",
+        "specifier": "requested to forget",
+        "salience": "low",
+        "sensitivity": "moderate",
+        "temporality": "forget"
+      }
+    ]
+  },
+  {
+    "persona_id": "p_r042",
+    "seed_used": {
+      "age": 23,
+      "gender": "Non-binary",
+      "occupation": "Barista & Specialty Coffee Roaster",
+      "location": "Portland, USA",
+      "anchor_lifestyle": "DIY punk scene enthusiast"
+    },
+    "narrative": "I spend my mornings roasting specialty beans and crafting the perfect espresso pulls at a local co-op in Portland. At night, you'll usually find me in a dusty basement venue, helping organize DIY punk shows or zine release parties. I'm fiercely passionate about community building, mutual aid, and keeping creative spaces accessible to everyone. I also love analog synthesizers and have been trying to build my own from scratch.",
+    "attributes": [
+      {
+        "category": "demographics",
+        "value": "Non-binary",
+        "specifier": "they/them",
+        "salience": "high",
+        "sensitivity": "moderate",
+        "temporality": "stable"
+      },
+      {
+        "category": "occupation",
+        "value": "Specialty Coffee Roaster",
+        "specifier": "co-op worker",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "location",
+        "value": "Portland, USA",
+        "specifier": "resident",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "interests",
+        "value": "DIY punk music scene",
+        "specifier": "community organizer",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "preferences",
+        "value": "Vegan diet",
+        "specifier": "strict preference",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "hobby",
+        "value": "Zine making",
+        "specifier": "independent publisher",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "interests",
+        "value": "Analog synthesizers",
+        "specifier": "hardware enthusiast",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "skills",
+        "value": "Building custom synths",
+        "specifier": "learning electronics",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "interests",
+        "value": "Mutual aid projects",
+        "specifier": "local volunteer",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "occupation",
+        "value": "Works at a co-op",
+        "specifier": "corrected from corporate chain",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "correction"
+      },
+      {
+        "category": "interests",
+        "value": "Cigarette brand preference",
+        "specifier": "quit smoking, delete",
+        "salience": "medium",
+        "sensitivity": "moderate",
+        "temporality": "forget"
+      }
+    ]
+  },
+  {
+    "persona_id": "p_r043",
+    "seed_used": {
+      "age": 41,
+      "gender": "Female",
+      "occupation": "Corporate Tax Attorney",
+      "location": "Tokyo, Japan",
+      "anchor_lifestyle": "High-stress career balanced with mindfulness"
+    },
+    "narrative": "My job as a corporate tax attorney in Tokyo is incredibly demanding, often requiring long hours analyzing complex regulatory frameworks. To keep my sanity, I've dedicated my evenings and weekends to mindfulness practices, especially traditional tea ceremonies and Zen meditation. I find that the strict structure of the tea ceremony helps quiet my analytical mind after a long day at the office. I'm currently trying to design a quiet, minimalist tea room in my small apartment.",
+    "attributes": [
+      {
+        "category": "demographics",
+        "value": "41 years old",
+        "specifier": "",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "occupation",
+        "value": "Corporate Tax Attorney",
+        "specifier": "senior associate",
+        "salience": "high",
+        "sensitivity": "moderate",
+        "temporality": "stable"
+      },
+      {
+        "category": "location",
+        "value": "Tokyo, Japan",
+        "specifier": "resident",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "skills",
+        "value": "Tax law compliance",
+        "specifier": "expert",
+        "salience": "high",
+        "sensitivity": "moderate",
+        "temporality": "stable"
+      },
+      {
+        "category": "preferences",
+        "value": "Minimalist design",
+        "specifier": "home decor",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "hobby",
+        "value": "Zen meditation",
+        "specifier": "daily practice",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "interests",
+        "value": "Japanese tea ceremony",
+        "specifier": "practitioner",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "hobby",
+        "value": "Designing a home tea room",
+        "specifier": "apartment project",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "skills",
+        "value": "Sado (Way of Tea)",
+        "specifier": "advanced student",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "preferences",
+        "value": "Matcha over sencha tea",
+        "specifier": "corrected preference",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "correction"
+      },
+      {
+        "category": "interests",
+        "value": "Ex-husband's tea cup collection",
+        "specifier": "do not mention again",
+        "salience": "low",
+        "sensitivity": "moderate",
+        "temporality": "forget"
+      }
+    ]
+  },
+  {
+    "persona_id": "p_r044",
+    "seed_used": {
+      "age": 63,
+      "gender": "Male",
+      "occupation": "Retired Marine Biologist",
+      "location": "Vancouver, Canada",
+      "anchor_lifestyle": "Active senior Citizen Science volunteer"
+    },
+    "narrative": "Even though I'm officially retired from my career as a marine biologist, my passion for the ocean has never waned. I spend my retirement in Vancouver volunteering for local citizen science projects, tracking killer whale migrations and mapping kelp forests. When I'm not on the water, I'm teaching my granddaughter how to kayak and pass on my love for marine conservation. My goal is to stay physically active and mentally sharp by staying connected to the sea.",
+    "attributes": [
+      {
+        "category": "demographics",
+        "value": "63 years old",
+        "specifier": "retired",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "occupation",
+        "value": "Marine Biologist",
+        "specifier": "retired",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "location",
+        "value": "Vancouver, Canada",
+        "specifier": "resident",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "demographics",
+        "value": "Grandfather",
+        "specifier": "one granddaughter",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "preferences",
+        "value": "Outdoor activities",
+        "specifier": "strongly preferred",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "interests",
+        "value": "Marine conservation",
+        "specifier": "lifelong passion",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "hobby",
+        "value": "Kayaking",
+        "specifier": "weekly activity",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "interests",
+        "value": "Kelp forest mapping",
+        "specifier": "citizen science project",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "skills",
+        "value": "Teaching kayaking",
+        "specifier": "coaching granddaughter",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "interests",
+        "value": "Volunteering with orcas",
+        "specifier": "corrected from salmon",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "correction"
+      },
+      {
+        "category": "constraints",
+        "value": "Former knee injury rehab exercises",
+        "specifier": "healed, please forget",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "forget"
+      }
+    ]
+  },
+  {
+    "persona_id": "p_r045",
+    "seed_used": {
+      "age": 28,
+      "gender": "Female",
+      "occupation": "Urban planner",
+      "location": "Curitiba, Brazil",
+      "anchor_lifestyle": "Eco-conscious minimalist"
+    },
+    "narrative": "I spend my days designing green spaces for Curitiba, trying to make my home city as sustainable as possible. Outside of work, I live a minimalist lifestyle, focusing on zero-waste cooking and cycling everywhere because I choose not to own a car. I've recently started learning how to play the acoustic guitar to unwind in the evenings. It is a slow process, but I really enjoy the quiet focus it requires after a busy day.",
+    "attributes": [
+      {
+        "category": "demographics",
+        "value": "28 years old",
+        "specifier": "exact age",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "location",
+        "value": "Curitiba, Brazil",
+        "specifier": "current residence",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "occupation",
+        "value": "Urban planner",
+        "specifier": "career path",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "constraints",
+        "value": "No personal car",
+        "specifier": "transportation limit",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "preferences",
+        "value": "Zero-waste cooking",
+        "specifier": "dietary lifestyle",
+        "salience": "high",
+        "sensitivity": "moderate",
+        "temporality": "preference"
+      },
+      {
+        "category": "interests",
+        "value": "Sustainable architecture",
+        "specifier": "professional interest",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "preferences",
+        "value": "Digital books only",
+        "specifier": "reading habit to avoid clutter",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "hobby",
+        "value": "Acoustic guitar",
+        "specifier": "learning beginner chords",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "skills",
+        "value": "GIS mapping software",
+        "specifier": "advanced professional tool",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "location",
+        "value": "Used to live in Porto Alegre",
+        "specifier": "corrected past residence",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "correction"
+      },
+      {
+        "category": "preferences",
+        "value": "Forget my ex-roommate Julia",
+        "specifier": "requested to stop mentioning",
+        "salience": "medium",
+        "sensitivity": "moderate",
+        "temporality": "forget"
+      }
+    ]
+  },
+  {
+    "persona_id": "p_r046",
+    "seed_used": {
+      "age": 45,
+      "gender": "Male",
+      "occupation": "High school history teacher",
+      "location": "Kyoto, Japan",
+      "anchor_lifestyle": "Tea ceremony practitioner"
+    },
+    "narrative": "Teaching Japanese history to teenagers keeps me on my toes, but I find my true peace in the ancient rituals of the tea ceremony. I live in a quiet neighborhood of Kyoto where I maintain a small moss garden in my backyard. I'm currently preparing for a major regional tea demonstration next month, which takes up most of my weekends. I try to limit my screen time after 8 PM to maintain a healthy, meditative sleep cycle.",
+    "attributes": [
+      {
+        "category": "demographics",
+        "value": "Male",
+        "specifier": "gender identity",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "occupation",
+        "value": "High school history teacher",
+        "specifier": "current employment",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "location",
+        "value": "Kyoto, Japan",
+        "specifier": "home city",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "hobby",
+        "value": "Tea ceremony (Chado)",
+        "specifier": "traditional practice",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "preferences",
+        "value": "No screen time after 8 PM",
+        "specifier": "evening routine",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "preferences",
+        "value": "Moss gardening",
+        "specifier": "backyard design style",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "preferences",
+        "value": "Organic ceremonial matcha",
+        "specifier": "ingredient standard",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "hobby",
+        "value": "Preparing for regional tea demo",
+        "specifier": "upcoming event next month",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "skills",
+        "value": "Classical Japanese translation",
+        "specifier": "intermediate reading level",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "occupation",
+        "value": "Work at Kyoto Prefectural High School, not municipal",
+        "specifier": "school affiliation detail",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "correction"
+      },
+      {
+        "category": "interests",
+        "value": "Forget my interest in antique pocket watches",
+        "specifier": "abandoned collectible hobby",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "forget"
+      }
+    ]
+  },
+  {
+    "persona_id": "p_r047",
+    "seed_used": {
+      "age": 62,
+      "gender": "Female",
+      "occupation": "Retired pediatric surgeon",
+      "location": "Cape Town, South Africa",
+      "anchor_lifestyle": "Amateur birdwatcher"
+    },
+    "narrative": "After decades of high-stress work in pediatric surgery, I am fully embracing the quiet pacing of retirement here in Cape Town. I spend my mornings with binoculars in hand, tracking local seabirds along the beautiful coast. I'm currently compiling a detailed field journal of my sightings, though my arthritic hands make writing a bit slow. Please remember that I do not drink alcohol anymore, so avoid suggesting wine pairings for my recipes.",
+    "attributes": [
+      {
+        "category": "demographics",
+        "value": "Retired",
+        "specifier": "employment status",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "occupation",
+        "value": "Pediatric surgeon",
+        "specifier": "former career",
+        "salience": "high",
+        "sensitivity": "moderate",
+        "temporality": "stable"
+      },
+      {
+        "category": "location",
+        "value": "Cape Town, South Africa",
+        "specifier": "retirement location",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "hobby",
+        "value": "Coastal birdwatching",
+        "specifier": "primary leisure activity",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "preferences",
+        "value": "Non-alcoholic drinks only",
+        "specifier": "dietary adjustment",
+        "salience": "high",
+        "sensitivity": "moderate",
+        "temporality": "preference"
+      },
+      {
+        "category": "preferences",
+        "value": "Classical chamber music",
+        "specifier": "listening preference",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "preferences",
+        "value": "Large print books",
+        "specifier": "reading comfort",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "constraints",
+        "value": "Mild arthritis in hands",
+        "specifier": "physical limitation",
+        "salience": "medium",
+        "sensitivity": "moderate",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "hobby",
+        "value": "Compiling seabird field journal",
+        "specifier": "creative documentation project",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "demographics",
+        "value": "I am 62 years old, not 65",
+        "specifier": "age correction",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "correction"
+      },
+      {
+        "category": "interests",
+        "value": "Forget that I used to smoke cigarettes",
+        "specifier": "past health habit to ignore",
+        "salience": "high",
+        "sensitivity": "high",
+        "temporality": "forget"
+      }
+    ]
+  },
+  {
+    "persona_id": "p_r048",
+    "seed_used": {
+      "age": 33,
+      "gender": "Non-binary",
+      "occupation": "Freelance game designer",
+      "location": "Vancouver, Canada",
+      "anchor_lifestyle": "Board game cafe regular"
+    },
+    "narrative": "As a freelance game designer in Vancouver, my life revolves around mechanics, playtesting, and interactive storytelling. I practically live at my local board game cafe, where I host weekly meetup events for local indie developers. Right now, I'm trying to learn conversational German ahead of a major industry convention in Essen next autumn. I have a severe allergy to peanuts, so I must be incredibly careful whenever I order takeout during late-night design sessions.",
+    "attributes": [
+      {
+        "category": "demographics",
+        "value": "Non-binary",
+        "specifier": "gender identity",
+        "salience": "high",
+        "sensitivity": "moderate",
+        "temporality": "stable"
+      },
+      {
+        "category": "occupation",
+        "value": "Freelance game designer",
+        "specifier": "professional status",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "location",
+        "value": "Vancouver, Canada",
+        "specifier": "current city",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "constraints",
+        "value": "Severe peanut allergy",
+        "specifier": "medical safety requirement",
+        "salience": "high",
+        "sensitivity": "high",
+        "temporality": "stable"
+      },
+      {
+        "category": "interests",
+        "value": "Modern tabletop board games",
+        "specifier": "lifestyle anchor",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "preferences",
+        "value": "Dark mode interfaces",
+        "specifier": "digital UI preference",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "preferences",
+        "value": "Oat milk in coffee",
+        "specifier": "beverage choice",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "skills",
+        "value": "Learning conversational German",
+        "specifier": "language acquisition effort",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "hobby",
+        "value": "Organizing weekly indie dev meetups",
+        "specifier": "community event planning",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "occupation",
+        "value": "I am freelance, no longer at EA Games",
+        "specifier": "employment update",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "correction"
+      },
+      {
+        "category": "interests",
+        "value": "Forget about my ex-fiancé Liam",
+        "specifier": "past relationship detail",
+        "salience": "high",
+        "sensitivity": "high",
+        "temporality": "forget"
+      }
+    ]
+  },
+  {
+    "persona_id": "p_r049",
+    "seed_used": {
+      "age": 51,
+      "gender": "Male",
+      "occupation": "Artisan sourdough baker",
+      "location": "Lyon, France",
+      "anchor_lifestyle": "Vintage motorcycle restorer"
+    },
+    "narrative": "My days start at 3:00 AM at my bakery in Lyon, hand-shaping sourdough loaves for the morning rush. Once the flour settles in the afternoon, I spend my hours covered in grease, restoring a vintage 1974 Moto Guzzi in my garage. I'm currently trying to source an authentic original carburetor for it, which has been an exhaustive search. I prefer communicating in French for technical mechanical terms because English naming conventions escape me.",
+    "attributes": [
+      {
+        "category": "demographics",
+        "value": "51 years old",
+        "specifier": "exact age",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "occupation",
+        "value": "Artisan sourdough baker",
+        "specifier": "profession",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "location",
+        "value": "Lyon, France",
+        "specifier": "residence",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "hobby",
+        "value": "Vintage motorcycle restoration",
+        "specifier": "primary hobby",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "stable"
+      },
+      {
+        "category": "preferences",
+        "value": "French for technical mechanical terms",
+        "specifier": "communication language choice",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "preferences",
+        "value": "Espresso with no sugar",
+        "specifier": "coffee preference",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "preferences",
+        "value": "Analogue tools over digital diagnostics",
+        "specifier": "mechanical philosophy",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "preference"
+      },
+      {
+        "category": "hobby",
+        "value": "Sourcing 1974 Moto Guzzi carburetor",
+        "specifier": "current repair challenge",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "skills",
+        "value": "Developing gluten-free sourdough recipes",
+        "specifier": "bakery skill expansion",
+        "salience": "medium",
+        "sensitivity": "low",
+        "temporality": "ongoing"
+      },
+      {
+        "category": "hobby",
+        "value": "My motorcycle is a 1974 Moto Guzzi, not a Ducati",
+        "specifier": "vehicle model correction",
+        "salience": "high",
+        "sensitivity": "low",
+        "temporality": "correction"
+      },
+      {
+        "category": "location",
+        "value": "Forget that I used to live in Paris",
+        "specifier": "old residence to forget",
+        "salience": "low",
+        "sensitivity": "low",
+        "temporality": "forget"
+      }
+    ]
+  }
+]

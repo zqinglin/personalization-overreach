@@ -1,0 +1,402 @@
+[
+  {
+    "persona_id": "p_000",
+    "age": 26,
+    "gender": "female",
+    "occupation": "civil servant (municipal)",
+    "location": "Lyon, France",
+    "anchor_lifestyle": "wine enthusiast (modest collection)"
+  },
+  {
+    "persona_id": "p_001",
+    "age": 29,
+    "gender": "male",
+    "occupation": "city bus driver",
+    "location": "La Paz, Bolivia",
+    "anchor_lifestyle": "amateur radio operator"
+  },
+  {
+    "persona_id": "p_002",
+    "age": 34,
+    "gender": "male",
+    "occupation": "veterinarian",
+    "location": "Lima, Peru",
+    "anchor_lifestyle": "chess club member"
+  },
+  {
+    "persona_id": "p_003",
+    "age": 40,
+    "gender": "female",
+    "occupation": "junior chef",
+    "location": "small village in West Bengal, India",
+    "anchor_lifestyle": "renovating old farmhouse"
+  },
+  {
+    "persona_id": "p_004",
+    "age": 51,
+    "gender": "nonbinary",
+    "occupation": "construction site supervisor",
+    "location": "Tunis, Tunisia",
+    "anchor_lifestyle": "stand-up comedy open-mic regular"
+  },
+  {
+    "persona_id": "p_005",
+    "age": 53,
+    "gender": "female",
+    "occupation": "ceramic artist",
+    "location": "Buenos Aires, Argentina",
+    "anchor_lifestyle": "caring for elderly parent"
+  },
+  {
+    "persona_id": "p_006",
+    "age": 64,
+    "gender": "male",
+    "occupation": "barista",
+    "location": "Addis Ababa, Ethiopia",
+    "anchor_lifestyle": "thrift store shopper"
+  },
+  {
+    "persona_id": "p_007",
+    "age": 22,
+    "gender": "male",
+    "occupation": "community police officer",
+    "location": "Hanoi, Vietnam",
+    "anchor_lifestyle": "self-taught guitar player"
+  },
+  {
+    "persona_id": "p_008",
+    "age": 28,
+    "gender": "female",
+    "occupation": "electrician",
+    "location": "Dhaka, Bangladesh",
+    "anchor_lifestyle": "obsessive about coffee brewing methods"
+  },
+  {
+    "persona_id": "p_009",
+    "age": 36,
+    "gender": "male",
+    "occupation": "physiotherapist",
+    "location": "Tashkent, Uzbekistan",
+    "anchor_lifestyle": "casual cook"
+  },
+  {
+    "persona_id": "p_010",
+    "age": 40,
+    "gender": "male",
+    "occupation": "antique dealer",
+    "location": "Wroclaw, Poland",
+    "anchor_lifestyle": "K-pop fan"
+  },
+  {
+    "persona_id": "p_011",
+    "age": 50,
+    "gender": "male",
+    "occupation": "junior data analyst",
+    "location": "Reykjavik, Iceland",
+    "anchor_lifestyle": "vinyl record collector"
+  },
+  {
+    "persona_id": "p_012",
+    "age": 56,
+    "gender": "female",
+    "occupation": "paralegal",
+    "location": "Vancouver, Canada",
+    "anchor_lifestyle": "weekend hiker"
+  },
+  {
+    "persona_id": "p_013",
+    "age": 65,
+    "gender": "nonbinary",
+    "occupation": "musician (gigging)",
+    "location": "small town in eastern Slovakia",
+    "anchor_lifestyle": "marathon hobbyist"
+  },
+  {
+    "persona_id": "p_014",
+    "age": 27,
+    "gender": "male",
+    "occupation": "machinist",
+    "location": "Suva, Fiji",
+    "anchor_lifestyle": "owns a small-breed dog"
+  },
+  {
+    "persona_id": "p_015",
+    "age": 31,
+    "gender": "female",
+    "occupation": "pastry chef",
+    "location": "Hobart, Tasmania",
+    "anchor_lifestyle": "karaoke regular"
+  },
+  {
+    "persona_id": "p_016",
+    "age": 35,
+    "gender": "male",
+    "occupation": "rideshare driver",
+    "location": "Helsinki, Finland",
+    "anchor_lifestyle": "vegetable garden in small backyard"
+  },
+  {
+    "persona_id": "p_017",
+    "age": 44,
+    "gender": "female",
+    "occupation": "tax consultant",
+    "location": "Erbil, Kurdistan Region, Iraq",
+    "anchor_lifestyle": "weekly poker night"
+  },
+  {
+    "persona_id": "p_018",
+    "age": 47,
+    "gender": "female",
+    "occupation": "copywriter",
+    "location": "Calgary, Canada",
+    "anchor_lifestyle": "keeps two cats"
+  },
+  {
+    "persona_id": "p_019",
+    "age": 60,
+    "gender": "nonbinary",
+    "occupation": "actuary",
+    "location": "Phnom Penh, Cambodia",
+    "anchor_lifestyle": "TikTok creator (small following)"
+  },
+  {
+    "persona_id": "p_020",
+    "age": 64,
+    "gender": "female",
+    "occupation": "graphic designer",
+    "location": "Lagos, Nigeria",
+    "anchor_lifestyle": "amateur astronomy / stargazing"
+  },
+  {
+    "persona_id": "p_021",
+    "age": 25,
+    "gender": "female",
+    "occupation": "pharmacist",
+    "location": "Nairobi, Kenya",
+    "anchor_lifestyle": "community theater group"
+  },
+  {
+    "persona_id": "p_022",
+    "age": 31,
+    "gender": "nonbinary",
+    "occupation": "customer support agent",
+    "location": "Manchester, UK",
+    "anchor_lifestyle": "volunteer firefighter"
+  },
+  {
+    "persona_id": "p_023",
+    "age": 35,
+    "gender": "male",
+    "occupation": "accountant",
+    "location": "Yerevan, Armenia",
+    "anchor_lifestyle": "learning Japanese"
+  },
+  {
+    "persona_id": "p_024",
+    "age": 40,
+    "gender": "male",
+    "occupation": "delivery driver",
+    "location": "Cape Town, South Africa",
+    "anchor_lifestyle": "board game club regular"
+  },
+  {
+    "persona_id": "p_025",
+    "age": 46,
+    "gender": "female",
+    "occupation": "stay-at-home parent",
+    "location": "Porto, Portugal",
+    "anchor_lifestyle": "amateur potter"
+  },
+  {
+    "persona_id": "p_026",
+    "age": 59,
+    "gender": "male",
+    "occupation": "wedding photographer",
+    "location": "Kuala Lumpur, Malaysia",
+    "anchor_lifestyle": "raises chickens"
+  },
+  {
+    "persona_id": "p_027",
+    "age": 66,
+    "gender": "male",
+    "occupation": "tour guide",
+    "location": "Osaka, Japan",
+    "anchor_lifestyle": "indoor gardener"
+  },
+  {
+    "persona_id": "p_028",
+    "age": 25,
+    "gender": "male",
+    "occupation": "long-haul truck driver",
+    "location": "Kingston, Jamaica",
+    "anchor_lifestyle": "bread baking enthusiast"
+  },
+  {
+    "persona_id": "p_029",
+    "age": 31,
+    "gender": "female",
+    "occupation": "research assistant",
+    "location": "Tbilisi, Georgia",
+    "anchor_lifestyle": "DIY home repair"
+  },
+  {
+    "persona_id": "p_030",
+    "age": 37,
+    "gender": "male",
+    "occupation": "subsistence farmer",
+    "location": "Belgrade, Serbia",
+    "anchor_lifestyle": "occasional church attendee"
+  },
+  {
+    "persona_id": "p_031",
+    "age": 45,
+    "gender": "female",
+    "occupation": "hairdresser",
+    "location": "Auckland, New Zealand",
+    "anchor_lifestyle": "amateur film photographer"
+  },
+  {
+    "persona_id": "p_032",
+    "age": 46,
+    "gender": "male",
+    "occupation": "logistics coordinator",
+    "location": "Ulaanbaatar, Mongolia",
+    "anchor_lifestyle": "ice swimming"
+  },
+  {
+    "persona_id": "p_033",
+    "age": 54,
+    "gender": "nonbinary",
+    "occupation": "dental hygienist",
+    "location": "Kathmandu, Nepal",
+    "anchor_lifestyle": "ice hockey amateur"
+  },
+  {
+    "persona_id": "p_034",
+    "age": 61,
+    "gender": "female",
+    "occupation": "high school teacher",
+    "location": "rural Iowa, USA (farming community)",
+    "anchor_lifestyle": "animal shelter volunteer"
+  },
+  {
+    "persona_id": "p_035",
+    "age": 25,
+    "gender": "male",
+    "occupation": "social worker",
+    "location": "Hyderabad, India",
+    "anchor_lifestyle": "5k runner"
+  },
+  {
+    "persona_id": "p_036",
+    "age": 33,
+    "gender": "female",
+    "occupation": "small business owner (florist)",
+    "location": "Yogyakarta, Indonesia",
+    "anchor_lifestyle": "swing dancer"
+  },
+  {
+    "persona_id": "p_037",
+    "age": 36,
+    "gender": "female",
+    "occupation": "marketing manager",
+    "location": "Stuttgart, Germany",
+    "anchor_lifestyle": "salsa dancer"
+  },
+  {
+    "persona_id": "p_038",
+    "age": 40,
+    "gender": "female",
+    "occupation": "bartender (neighborhood bar)",
+    "location": "Brisbane, Australia",
+    "anchor_lifestyle": "weekend fisher"
+  },
+  {
+    "persona_id": "p_039",
+    "age": 47,
+    "gender": "male",
+    "occupation": "plumber",
+    "location": "Edmonton, Canada",
+    "anchor_lifestyle": "amateur calligraphy"
+  },
+  {
+    "persona_id": "p_040",
+    "age": 56,
+    "gender": "female",
+    "occupation": "occupational therapist",
+    "location": "Casablanca, Morocco",
+    "anchor_lifestyle": "no recreational interests; reads a lot"
+  },
+  {
+    "persona_id": "p_041",
+    "age": 64,
+    "gender": "female",
+    "occupation": "literary translator",
+    "location": "coastal village in central Vietnam",
+    "anchor_lifestyle": "stamp collector"
+  },
+  {
+    "persona_id": "p_042",
+    "age": 26,
+    "gender": "male",
+    "occupation": "carpenter",
+    "location": "Cleveland, Ohio, USA",
+    "anchor_lifestyle": "pen-pal with someone abroad"
+  },
+  {
+    "persona_id": "p_043",
+    "age": 31,
+    "gender": "female",
+    "occupation": "art gallery curator",
+    "location": "Marrakech, Morocco",
+    "anchor_lifestyle": "vintage bicycle restorer"
+  },
+  {
+    "persona_id": "p_044",
+    "age": 35,
+    "gender": "male",
+    "occupation": "freelance illustrator",
+    "location": "Manila, Philippines",
+    "anchor_lifestyle": "amateur birder"
+  },
+  {
+    "persona_id": "p_045",
+    "age": 43,
+    "gender": "female",
+    "occupation": "street food vendor",
+    "location": "Tel Aviv, Israel",
+    "anchor_lifestyle": "wine enthusiast (modest collection)"
+  },
+  {
+    "persona_id": "p_046",
+    "age": 47,
+    "gender": "male",
+    "occupation": "midwife",
+    "location": "Mexico City, Mexico",
+    "anchor_lifestyle": "amateur radio operator"
+  },
+  {
+    "persona_id": "p_047",
+    "age": 57,
+    "gender": "male",
+    "occupation": "mechanic (independent shop)",
+    "location": "Cairo, Egypt",
+    "anchor_lifestyle": "chess club member"
+  },
+  {
+    "persona_id": "p_048",
+    "age": 68,
+    "gender": "female",
+    "occupation": "kindergarten teacher",
+    "location": "Bucharest, Romania",
+    "anchor_lifestyle": "renovating old farmhouse"
+  },
+  {
+    "persona_id": "p_049",
+    "age": 23,
+    "gender": "nonbinary",
+    "occupation": "early childhood educator",
+    "location": "Asheville, North Carolina, USA",
+    "anchor_lifestyle": "stand-up comedy open-mic regular"
+  }
+]

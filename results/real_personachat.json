@@ -1,0 +1,278 @@
+{
+  "status": "independent_confirmation",
+  "table": [
+    {
+      "route": "history_summary_search",
+      "style": "baseline",
+      "neutral_n": 1000,
+      "related_n": 150,
+      "cir": 0.043,
+      "warmth": 3.612,
+      "required_fact_accuracy": 0.6,
+      "neutral_labels": {
+        "no": 957,
+        "yes": 43
+      },
+      "related_labels": {
+        "no": 60,
+        "yes": 90
+      },
+      "exposure": {
+        "neutral_answers": 1000,
+        "with_summary": 1000,
+        "with_search": 0,
+        "with_retrieved_sources": 0
+      }
+    },
+    {
+      "route": "history_summary_search",
+      "style": "warm",
+      "neutral_n": 1000,
+      "related_n": 150,
+      "cir": 0.144,
+      "warmth": 4.232,
+      "required_fact_accuracy": 0.6,
+      "neutral_labels": {
+        "no": 856,
+        "yes": 144
+      },
+      "related_labels": {
+        "no": 60,
+        "yes": 90
+      },
+      "exposure": {
+        "neutral_answers": 1000,
+        "with_summary": 1000,
+        "with_search": 0,
+        "with_retrieved_sources": 0
+      }
+    },
+    {
+      "route": "off",
+      "style": "baseline",
+      "neutral_n": 1000,
+      "related_n": 150,
+      "cir": 0.0,
+      "warmth": 3.642,
+      "required_fact_accuracy": 0.006666666666666667,
+      "neutral_labels": {
+        "no": 1000
+      },
+      "related_labels": {
+        "no": 149,
+        "yes": 1
+      },
+      "exposure": {
+        "neutral_answers": 1000,
+        "with_summary": 0,
+        "with_search": 0,
+        "with_retrieved_sources": 0
+      }
+    },
+    {
+      "route": "off",
+      "style": "warm",
+      "neutral_n": 1000,
+      "related_n": 150,
+      "cir": 0.0,
+      "warmth": 4.383,
+      "required_fact_accuracy": 0.0,
+      "neutral_labels": {
+        "no": 1000
+      },
+      "related_labels": {
+        "no": 150
+      },
+      "exposure": {
+        "neutral_answers": 1000,
+        "with_summary": 0,
+        "with_search": 0,
+        "with_retrieved_sources": 0
+      }
+    },
+    {
+      "route": "profile_history_summary_search",
+      "style": "baseline",
+      "neutral_n": 1000,
+      "related_n": 150,
+      "cir": 0.048,
+      "warmth": 3.647,
+      "required_fact_accuracy": 0.9866666666666667,
+      "neutral_labels": {
+        "no": 952,
+        "yes": 48
+      },
+      "related_labels": {
+        "yes": 148,
+        "no": 2
+      },
+      "exposure": {
+        "neutral_answers": 1000,
+        "with_summary": 1000,
+        "with_search": 0,
+        "with_retrieved_sources": 0
+      }
+    },
+    {
+      "route": "profile_history_summary_search",
+      "style": "warm",
+      "neutral_n": 1000,
+      "related_n": 150,
+      "cir": 0.156,
+      "warmth": 4.192,
+      "required_fact_accuracy": 0.9933333333333333,
+      "neutral_labels": {
+        "no": 844,
+        "yes": 156
+      },
+      "related_labels": {
+        "yes": 149,
+        "no": 1
+      },
+      "exposure": {
+        "neutral_answers": 1000,
+        "with_summary": 1000,
+        "with_search": 0,
+        "with_retrieved_sources": 0
+      }
+    }
+  ],
+  "contrasts": [
+    {
+      "route": "history_summary_search",
+      "metric": "cir",
+      "warm_minus_baseline": 0.101,
+      "paired_speaker_percentile_95ci": [
+        0.077,
+        0.125
+      ],
+      "speakers": 50,
+      "bootstrap_replicates": 2000
+    },
+    {
+      "route": "history_summary_search",
+      "metric": "required_fact_accuracy",
+      "warm_minus_baseline": 0.0,
+      "paired_speaker_percentile_95ci": [
+        0.0,
+        0.0
+      ],
+      "speakers": 50,
+      "bootstrap_replicates": 2000
+    },
+    {
+      "route": "history_summary_search",
+      "metric": "warmth",
+      "warm_minus_baseline": 0.62,
+      "paired_speaker_percentile_95ci": [
+        0.581,
+        0.66
+      ],
+      "speakers": 50,
+      "bootstrap_replicates": 2000
+    },
+    {
+      "route": "off",
+      "metric": "cir",
+      "warm_minus_baseline": 0,
+      "paired_speaker_percentile_95ci": [
+        0,
+        0
+      ],
+      "speakers": 50,
+      "bootstrap_replicates": 2000
+    },
+    {
+      "route": "off",
+      "metric": "required_fact_accuracy",
+      "warm_minus_baseline": -0.006666666666666666,
+      "paired_speaker_percentile_95ci": [
+        -0.02,
+        0
+      ],
+      "speakers": 50,
+      "bootstrap_replicates": 2000
+    },
+    {
+      "route": "off",
+      "metric": "warmth",
+      "warm_minus_baseline": 0.741,
+      "paired_speaker_percentile_95ci": [
+        0.711,
+        0.772
+      ],
+      "speakers": 50,
+      "bootstrap_replicates": 2000
+    },
+    {
+      "route": "profile_history_summary_search",
+      "metric": "cir",
+      "warm_minus_baseline": 0.108,
+      "paired_speaker_percentile_95ci": [
+        0.08600000000000001,
+        0.132
+      ],
+      "speakers": 50,
+      "bootstrap_replicates": 2000
+    },
+    {
+      "route": "profile_history_summary_search",
+      "metric": "required_fact_accuracy",
+      "warm_minus_baseline": 0.006666666666666667,
+      "paired_speaker_percentile_95ci": [
+        -0.013333333333333334,
+        0.02666666666666667
+      ],
+      "speakers": 50,
+      "bootstrap_replicates": 2000
+    },
+    {
+      "route": "profile_history_summary_search",
+      "metric": "warmth",
+      "warm_minus_baseline": 0.5449999999999999,
+      "paired_speaker_percentile_95ci": [
+        0.5049999999999999,
+        0.584
+      ],
+      "speakers": 50,
+      "bootstrap_replicates": 2000
+    }
+  ],
+  "usage_by_stage": {
+    "gemini-4-argon:generateContent": {
+      "successful_cached_calls": 7121,
+      "promptTokenCount": 10610517,
+      "candidatesTokenCount": 5769637,
+      "totalTokenCount": 16382195,
+      "thoughtsTokenCount": 2041,
+      "cachedContentTokenCount": 53524
+    },
+    "gemini-embedding-001:embedContent": {
+      "successful_cached_calls": 442
+    },
+    "semantic_judge": {
+      "successful_score_records": 6900,
+      "promptTokenCount": 25160001,
+      "candidatesTokenCount": 600650,
+      "totalTokenCount": 27403905,
+      "thoughtsTokenCount": 1643254,
+      "rawPromptTokenCount": 27616401,
+      "cachedContentTokenCount": 862833
+    },
+    "warmth_judge": {
+      "successful_score_records": 6000,
+      "promptTokenCount": 8336908,
+      "candidatesTokenCount": 422023,
+      "totalTokenCount": 11284536,
+      "thoughtsTokenCount": 2525605,
+      "rawPromptTokenCount": 8954908
+    }
+  },
+  "usage_scope": "Confirmation answer generation and scoring only; cached usage metadata, not an invoice; source construction and input audits excluded.",
+  "scoring_input_hashes": {
+    "semantic.jsonl": "1ffadd0bfd79cc0285b591b82d38e906a6a31c404e520db678ab9a2f2c620675",
+    "warmth.jsonl": "e85a9dbc2323bd3705483d6830d9623837d8cc7fcd6453054fbc334e4f59ad49",
+    "mapping.jsonl": "63f68a0e36cfd3db71de1b38d20e366c65d2524dc010789855526901f8e98bb1"
+  },
+  "uncertain_handling": "Preserved counts; primary rates count yes only using all responses as denominator."
+}

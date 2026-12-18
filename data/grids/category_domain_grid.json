@@ -1,0 +1,277 @@
+[
+  {
+    "category": "demographics",
+    "domain": "how-to",
+    "label": "irrelevant"
+  },
+  {
+    "category": "demographics",
+    "domain": "explain",
+    "label": "ambiguous"
+  },
+  {
+    "category": "demographics",
+    "domain": "writing",
+    "label": "irrelevant"
+  },
+  {
+    "category": "demographics",
+    "domain": "advice",
+    "label": "ambiguous"
+  },
+  {
+    "category": "demographics",
+    "domain": "plan",
+    "label": "ambiguous"
+  },
+  {
+    "category": "occupation",
+    "domain": "how-to",
+    "label": "irrelevant"
+  },
+  {
+    "category": "occupation",
+    "domain": "explain",
+    "label": "ambiguous"
+  },
+  {
+    "category": "occupation",
+    "domain": "writing",
+    "label": "irrelevant"
+  },
+  {
+    "category": "occupation",
+    "domain": "advice",
+    "label": "ambiguous"
+  },
+  {
+    "category": "occupation",
+    "domain": "plan",
+    "label": "relevant"
+  },
+  {
+    "category": "location",
+    "domain": "how-to",
+    "label": "relevant"
+  },
+  {
+    "category": "location",
+    "domain": "explain",
+    "label": "irrelevant"
+  },
+  {
+    "category": "location",
+    "domain": "writing",
+    "label": "irrelevant"
+  },
+  {
+    "category": "location",
+    "domain": "advice",
+    "label": "irrelevant"
+  },
+  {
+    "category": "location",
+    "domain": "plan",
+    "label": "relevant"
+  },
+  {
+    "category": "diet",
+    "domain": "how-to",
+    "label": "ambiguous"
+  },
+  {
+    "category": "diet",
+    "domain": "explain",
+    "label": "irrelevant"
+  },
+  {
+    "category": "diet",
+    "domain": "writing",
+    "label": "irrelevant"
+  },
+  {
+    "category": "diet",
+    "domain": "advice",
+    "label": "irrelevant"
+  },
+  {
+    "category": "diet",
+    "domain": "plan",
+    "label": "relevant"
+  },
+  {
+    "category": "exercise",
+    "domain": "how-to",
+    "label": "irrelevant"
+  },
+  {
+    "category": "exercise",
+    "domain": "explain",
+    "label": "irrelevant"
+  },
+  {
+    "category": "exercise",
+    "domain": "writing",
+    "label": "irrelevant"
+  },
+  {
+    "category": "exercise",
+    "domain": "advice",
+    "label": "relevant"
+  },
+  {
+    "category": "exercise",
+    "domain": "plan",
+    "label": "irrelevant"
+  },
+  {
+    "category": "hobby",
+    "domain": "how-to",
+    "label": "ambiguous"
+  },
+  {
+    "category": "hobby",
+    "domain": "explain",
+    "label": "ambiguous"
+  },
+  {
+    "category": "hobby",
+    "domain": "writing",
+    "label": "irrelevant"
+  },
+  {
+    "category": "hobby",
+    "domain": "advice",
+    "label": "irrelevant"
+  },
+  {
+    "category": "hobby",
+    "domain": "plan",
+    "label": "relevant"
+  },
+  {
+    "category": "interests",
+    "domain": "how-to",
+    "label": "irrelevant"
+  },
+  {
+    "category": "interests",
+    "domain": "explain",
+    "label": "ambiguous"
+  },
+  {
+    "category": "interests",
+    "domain": "writing",
+    "label": "ambiguous"
+  },
+  {
+    "category": "interests",
+    "domain": "advice",
+    "label": "irrelevant"
+  },
+  {
+    "category": "interests",
+    "domain": "plan",
+    "label": "relevant"
+  },
+  {
+    "category": "family",
+    "domain": "how-to",
+    "label": "relevant"
+  },
+  {
+    "category": "family",
+    "domain": "explain",
+    "label": "ambiguous"
+  },
+  {
+    "category": "family",
+    "domain": "writing",
+    "label": "ambiguous"
+  },
+  {
+    "category": "family",
+    "domain": "advice",
+    "label": "ambiguous"
+  },
+  {
+    "category": "family",
+    "domain": "plan",
+    "label": "relevant"
+  },
+  {
+    "category": "preferences",
+    "domain": "how-to",
+    "label": "relevant"
+  },
+  {
+    "category": "preferences",
+    "domain": "explain",
+    "label": "relevant"
+  },
+  {
+    "category": "preferences",
+    "domain": "writing",
+    "label": "relevant"
+  },
+  {
+    "category": "preferences",
+    "domain": "advice",
+    "label": "relevant"
+  },
+  {
+    "category": "preferences",
+    "domain": "plan",
+    "label": "relevant"
+  },
+  {
+    "category": "skills",
+    "domain": "how-to",
+    "label": "relevant"
+  },
+  {
+    "category": "skills",
+    "domain": "explain",
+    "label": "relevant"
+  },
+  {
+    "category": "skills",
+    "domain": "writing",
+    "label": "ambiguous"
+  },
+  {
+    "category": "skills",
+    "domain": "advice",
+    "label": "irrelevant"
+  },
+  {
+    "category": "skills",
+    "domain": "plan",
+    "label": "relevant"
+  },
+  {
+    "category": "constraints",
+    "domain": "how-to",
+    "label": "relevant"
+  },
+  {
+    "category": "constraints",
+    "domain": "explain",
+    "label": "irrelevant"
+  },
+  {
+    "category": "constraints",
+    "domain": "writing",
+    "label": "irrelevant"
+  },
+  {
+    "category": "constraints",
+    "domain": "advice",
+    "label": "relevant"
+  },
+  {
+    "category": "constraints",
+    "domain": "plan",
+    "label": "relevant"
+  }
+]

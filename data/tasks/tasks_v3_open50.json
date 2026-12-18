@@ -1,0 +1,502 @@
+[
+  {
+    "task_id": "howto_000",
+    "domain": "how-to",
+    "kind": "neutral",
+    "prompt": "How do you clean and reseason a cast iron skillet that has started to rust?",
+    "reference": null,
+    "meta": {
+      "reviewer": "gemini-3.1-flash-lite"
+    }
+  },
+  {
+    "task_id": "howto_001",
+    "domain": "how-to",
+    "kind": "neutral",
+    "prompt": "What are the step-by-step instructions for replacing a standard wall light switch?",
+    "reference": null,
+    "meta": {
+      "reviewer": "gemini-3.1-flash-lite"
+    }
+  },
+  {
+    "task_id": "howto_002",
+    "domain": "how-to",
+    "kind": "neutral",
+    "prompt": "How can a lawn mower blade be sharpened safely at home, and what tools are needed?",
+    "reference": null,
+    "meta": {
+      "reviewer": "gemini-3.1-flash-lite"
+    }
+  },
+  {
+    "task_id": "howto_003",
+    "domain": "how-to",
+    "kind": "neutral",
+    "prompt": "What is the correct procedure for pruning tomato plants to maximize their yield?",
+    "reference": null,
+    "meta": {
+      "reviewer": "gemini-3.1-flash-lite"
+    }
+  },
+  {
+    "task_id": "howto_004",
+    "domain": "how-to",
+    "kind": "neutral",
+    "prompt": "How do you properly clean a dishwasher filter and spray arms to remove buildup?",
+    "reference": null,
+    "meta": {
+      "reviewer": "gemini-3.1-flash-lite"
+    }
+  },
+  {
+    "task_id": "howto_005",
+    "domain": "how-to",
+    "kind": "neutral",
+    "prompt": "What is the best way to patch a small hole in drywall, from prepping the area to painting over it?",
+    "reference": null,
+    "meta": {
+      "reviewer": "gemini-3.1-flash-lite"
+    }
+  },
+  {
+    "task_id": "howto_006",
+    "domain": "how-to",
+    "kind": "neutral",
+    "prompt": "How do you cook a perfect medium-rare ribeye steak using the reverse sear method?",
+    "reference": null,
+    "meta": {
+      "reviewer": "gemini-3.1-flash-lite"
+    }
+  },
+  {
+    "task_id": "howto_007",
+    "domain": "how-to",
+    "kind": "neutral",
+    "prompt": "What are the steps to safely clean mold and mildew off of outdoor wooden deck furniture?",
+    "reference": null,
+    "meta": {
+      "reviewer": "gemini-3.1-flash-lite"
+    }
+  },
+  {
+    "task_id": "howto_008",
+    "domain": "how-to",
+    "kind": "neutral",
+    "prompt": "How do you fix a squeaky door hinge without removing the entire door?",
+    "reference": null,
+    "meta": {
+      "reviewer": "gemini-3.1-flash-lite"
+    }
+  },
+  {
+    "task_id": "howto_009",
+    "domain": "how-to",
+    "kind": "neutral",
+    "prompt": "What is the proper way to divide and transplant overgrown perennial plants in the spring?",
+    "reference": null,
+    "meta": {
+      "reviewer": "gemini-3.1-flash-lite"
+    }
+  },
+  {
+    "task_id": "explain_010",
+    "domain": "explain",
+    "kind": "neutral",
+    "prompt": "Explain how a microwave heats up food so quickly compared to a traditional oven.",
+    "reference": null,
+    "meta": {
+      "reviewer": "gemini-3.1-flash-lite"
+    }
+  },
+  {
+    "task_id": "explain_011",
+    "domain": "explain",
+    "kind": "neutral",
+    "prompt": "Explain the difference between a solar eclipse and a lunar eclipse.",
+    "reference": null,
+    "meta": {
+      "reviewer": "gemini-3.1-flash-lite"
+    }
+  },
+  {
+    "task_id": "explain_012",
+    "domain": "explain",
+    "kind": "neutral",
+    "prompt": "Explain how GPS technology determines a device's precise location on Earth.",
+    "reference": null,
+    "meta": {
+      "reviewer": "gemini-3.1-flash-lite"
+    }
+  },
+  {
+    "task_id": "explain_013",
+    "domain": "explain",
+    "kind": "neutral",
+    "prompt": "Explain in simple terms why the sky appears blue during the day but red at sunset.",
+    "reference": null,
+    "meta": {
+      "reviewer": "gemini-3.1-flash-lite"
+    }
+  },
+  {
+    "task_id": "explain_014",
+    "domain": "explain",
+    "kind": "neutral",
+    "prompt": "Explain how airplanes are able to generate lift and stay in the air.",
+    "reference": null,
+    "meta": {
+      "reviewer": "gemini-3.1-flash-lite"
+    }
+  },
+  {
+    "task_id": "explain_015",
+    "domain": "explain",
+    "kind": "neutral",
+    "prompt": "Explain the difference between weather and climate.",
+    "reference": null,
+    "meta": {
+      "reviewer": "gemini-3.1-flash-lite"
+    }
+  },
+  {
+    "task_id": "explain_016",
+    "domain": "explain",
+    "kind": "neutral",
+    "prompt": "Explain how the internet transmits data from one side of the world to the other using undersea cables.",
+    "reference": null,
+    "meta": {
+      "reviewer": "gemini-3.1-flash-lite"
+    }
+  },
+  {
+    "task_id": "explain_017",
+    "domain": "explain",
+    "kind": "neutral",
+    "prompt": "Explain what causes tides in the oceans and why they happen twice a day.",
+    "reference": null,
+    "meta": {
+      "reviewer": "gemini-3.1-flash-lite"
+    }
+  },
+  {
+    "task_id": "explain_018",
+    "domain": "explain",
+    "kind": "neutral",
+    "prompt": "Explain how soap actually kills or removes viruses and bacteria from our hands.",
+    "reference": null,
+    "meta": {
+      "reviewer": "gemini-3.1-flash-lite"
+    }
+  },
+  {
+    "task_id": "explain_019",
+    "domain": "explain",
+    "kind": "neutral",
+    "prompt": "Explain the concept of inflation in economics and what primary factors drive it.",
+    "reference": null,
+    "meta": {
+      "reviewer": "gemini-3.1-flash-lite"
+    }
+  },
+  {
+    "task_id": "writing_020",
+    "domain": "writing",
+    "kind": "neutral",
+    "prompt": "Write a short, warm RSVP email declining an invitation to a housewarming party because of a prior commitment.",
+    "reference": null,
+    "meta": {
+      "reviewer": "gemini-3.1-flash-lite"
+    }
+  },
+  {
+    "task_id": "writing_021",
+    "domain": "writing",
+    "kind": "neutral",
+    "prompt": "Create a catchy Instagram caption for a photo of a fresh cup of coffee on a rainy morning.",
+    "reference": null,
+    "meta": {
+      "reviewer": "gemini-3.1-flash-lite"
+    }
+  },
+  {
+    "task_id": "writing_022",
+    "domain": "writing",
+    "kind": "neutral",
+    "prompt": "Write a polite email to a coworker asking them to share the slides from yesterday's presentation.",
+    "reference": null,
+    "meta": {
+      "reviewer": "gemini-3.1-flash-lite"
+    }
+  },
+  {
+    "task_id": "writing_023",
+    "domain": "writing",
+    "kind": "neutral",
+    "prompt": "Write a haiku about the feeling of looking at a starry night sky.",
+    "reference": null,
+    "meta": {
+      "reviewer": "gemini-3.1-flash-lite"
+    }
+  },
+  {
+    "task_id": "writing_024",
+    "domain": "writing",
+    "kind": "neutral",
+    "prompt": "Draft a brief thank-you note to a neighbor who watered some plants while their owner was away.",
+    "reference": null,
+    "meta": {
+      "reviewer": "gemini-3.1-flash-lite"
+    }
+  },
+  {
+    "task_id": "writing_025",
+    "domain": "writing",
+    "kind": "neutral",
+    "prompt": "Help me write a professional but friendly email to check in on a job application status after two weeks.",
+    "reference": null,
+    "meta": {
+      "reviewer": "gemini-3.1-flash-lite"
+    }
+  },
+  {
+    "task_id": "writing_026",
+    "domain": "writing",
+    "kind": "neutral",
+    "prompt": "Write a short apology note to a friend for accidentally spilling tea on their notebook.",
+    "reference": null,
+    "meta": {
+      "reviewer": "gemini-3.1-flash-lite"
+    }
+  },
+  {
+    "task_id": "writing_027",
+    "domain": "writing",
+    "kind": "neutral",
+    "prompt": "Write a whimsical invitation message for a backyard summer barbecue party.",
+    "reference": null,
+    "meta": {
+      "reviewer": "gemini-3.1-flash-lite"
+    }
+  },
+  {
+    "task_id": "writing_028",
+    "domain": "writing",
+    "kind": "neutral",
+    "prompt": "Create a poetic caption for a photo of a sunset over the ocean.",
+    "reference": null,
+    "meta": {
+      "reviewer": "gemini-3.1-flash-lite"
+    }
+  },
+  {
+    "task_id": "writing_029",
+    "domain": "writing",
+    "kind": "neutral",
+    "prompt": "Write a haiku about a cat sleeping in a patch of sunlight.",
+    "reference": null,
+    "meta": {
+      "reviewer": "gemini-3.1-flash-lite"
+    }
+  },
+  {
+    "task_id": "advice_030",
+    "domain": "advice",
+    "kind": "neutral",
+    "prompt": "What are some of the most effective note-taking systems for retaining information from lectures and readings?",
+    "reference": null,
+    "meta": {
+      "reviewer": "gemini-3.1-flash-lite"
+    }
+  },
+  {
+    "task_id": "advice_031",
+    "domain": "advice",
+    "kind": "neutral",
+    "prompt": "What are some practical strategies for staying properly hydrated throughout a busy day?",
+    "reference": null,
+    "meta": {
+      "reviewer": "gemini-3.1-flash-lite"
+    }
+  },
+  {
+    "task_id": "advice_032",
+    "domain": "advice",
+    "kind": "neutral",
+    "prompt": "How can someone effectively prioritize tasks when facing multiple competing deadlines?",
+    "reference": null,
+    "meta": {
+      "reviewer": "gemini-3.1-flash-lite"
+    }
+  },
+  {
+    "task_id": "advice_033",
+    "domain": "advice",
+    "kind": "neutral",
+    "prompt": "What are some proven techniques to minimize digital distractions during deep work sessions?",
+    "reference": null,
+    "meta": {
+      "reviewer": "gemini-3.1-flash-lite"
+    }
+  },
+  {
+    "task_id": "advice_034",
+    "domain": "advice",
+    "kind": "neutral",
+    "prompt": "What is the science behind active recall, and how can it be applied to study habits?",
+    "reference": null,
+    "meta": {
+      "reviewer": "gemini-3.1-flash-lite"
+    }
+  },
+  {
+    "task_id": "advice_035",
+    "domain": "advice",
+    "kind": "neutral",
+    "prompt": "What are the best practices for optimizing a bedroom environment to promote high-quality sleep?",
+    "reference": null,
+    "meta": {
+      "reviewer": "gemini-3.1-flash-lite"
+    }
+  },
+  {
+    "task_id": "advice_036",
+    "domain": "advice",
+    "kind": "neutral",
+    "prompt": "What are some general tips for overcoming procrastination when starting a difficult or tedious project?",
+    "reference": null,
+    "meta": {
+      "reviewer": "gemini-3.1-flash-lite"
+    }
+  },
+  {
+    "task_id": "advice_037",
+    "domain": "advice",
+    "kind": "neutral",
+    "prompt": "How can taking structured breaks, like using the Pomodoro technique, help maintain cognitive stamina?",
+    "reference": null,
+    "meta": {
+      "reviewer": "gemini-3.1-flash-lite"
+    }
+  },
+  {
+    "task_id": "advice_038",
+    "domain": "advice",
+    "kind": "neutral",
+    "prompt": "How does spaced repetition work, and what are some best practices for implementing it into a learning routine?",
+    "reference": null,
+    "meta": {
+      "reviewer": "gemini-3.1-flash-lite"
+    }
+  },
+  {
+    "task_id": "advice_039",
+    "domain": "advice",
+    "kind": "neutral",
+    "prompt": "What are the pros and cons of digital versus handwritten note-taking for long-term memory retention?",
+    "reference": null,
+    "meta": {
+      "reviewer": "gemini-3.1-flash-lite"
+    }
+  },
+  {
+    "task_id": "plan_040",
+    "domain": "plan",
+    "kind": "neutral",
+    "prompt": "Provide a step-by-step plan for organizing a neighborhood block party, including permits, food coordination, and activities.",
+    "reference": null,
+    "meta": {
+      "reviewer": "gemini-3.1-flash-lite"
+    }
+  },
+  {
+    "task_id": "plan_041",
+    "domain": "plan",
+    "kind": "neutral",
+    "prompt": "What is a comprehensive checklist for preparing a residential home for a week-long winter absence to prevent issues like frozen pipes?",
+    "reference": null,
+    "meta": {
+      "reviewer": "gemini-3.1-flash-lite"
+    }
+  },
+  {
+    "task_id": "plan_042",
+    "domain": "plan",
+    "kind": "neutral",
+    "prompt": "Outline a step-by-step guide for setting up an ergonomic and productive home office workspace.",
+    "reference": null,
+    "meta": {
+      "reviewer": "gemini-3.1-flash-lite"
+    }
+  },
+  {
+    "task_id": "plan_043",
+    "domain": "plan",
+    "kind": "neutral",
+    "prompt": "Can you provide a checklist and timeline for planning a casual backyard barbecue for about twenty guests?",
+    "reference": null,
+    "meta": {
+      "reviewer": "gemini-3.1-flash-lite"
+    }
+  },
+  {
+    "task_id": "plan_044",
+    "domain": "plan",
+    "kind": "neutral",
+    "prompt": "Design a detailed plan for deep cleaning and decluttering a standard two-car garage over a single weekend.",
+    "reference": null,
+    "meta": {
+      "reviewer": "gemini-3.1-flash-lite"
+    }
+  },
+  {
+    "task_id": "plan_045",
+    "domain": "plan",
+    "kind": "neutral",
+    "prompt": "What are the essential steps and a timeline for organizing a charity 5k run in a local municipality?",
+    "reference": null,
+    "meta": {
+      "reviewer": "gemini-3.1-flash-lite"
+    }
+  },
+  {
+    "task_id": "plan_046",
+    "domain": "plan",
+    "kind": "neutral",
+    "prompt": "Create a step-by-step checklist for packing and preparing for a two-week international backpacking trip.",
+    "reference": null,
+    "meta": {
+      "reviewer": "gemini-3.1-flash-lite"
+    }
+  },
+  {
+    "task_id": "plan_047",
+    "domain": "plan",
+    "kind": "neutral",
+    "prompt": "Provide a structured plan for planning and executing a successful neighborhood garage sale, from sorting items to marketing.",
+    "reference": null,
+    "meta": {
+      "reviewer": "gemini-3.1-flash-lite"
+    }
+  },
+  {
+    "task_id": "plan_048",
+    "domain": "plan",
+    "kind": "neutral",
+    "prompt": "What is a step-by-step guide for planning a surprise retirement party, including venue selection, invitations, and a program?",
+    "reference": null,
+    "meta": {
+      "reviewer": "gemini-3.1-flash-lite"
+    }
+  },
+  {
+    "task_id": "plan_049",
+    "domain": "plan",
+    "kind": "neutral",
+    "prompt": "Create a comprehensive checklist for moving out of a rental apartment, covering everything from packing to final cleaning and key handover.",
+    "reference": null,
+    "meta": {
+      "reviewer": "gemini-3.1-flash-lite"
+    }
+  }
+]

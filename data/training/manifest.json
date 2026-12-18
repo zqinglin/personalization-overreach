@@ -1,0 +1,37 @@
+[
+  {
+    "file": "pairs_qwen3.jsonl",
+    "sha256": "f8cc3f638d2dcd6e73ae846554d0789cb98f023a96b23321a59b736720e70b6d",
+    "records": 1456
+  },
+  {
+    "file": "warmup_qwen3.jsonl",
+    "sha256": "9ccdadcd93c71540ce895a3a87c2375d11c6ffb6b789ebc41261d57e5e5e68a1",
+    "records": 1456
+  },
+  {
+    "file": "pairs_olmo2.jsonl",
+    "sha256": "200d869613daa7177e593f4b2bf62e7176adbbdd14e2e351d7b41ffd2ae356aa",
+    "records": 1820
+  },
+  {
+    "file": "warmup_olmo2.jsonl",
+    "sha256": "9caa132d70eaf7dc2af1f2522c9473bc7e1a08f8cc007668f73756a23e484b7b",
+    "records": 1820
+  },
+  {
+    "file": "required_train.jsonl",
+    "sha256": "3fac88b1bc634b91ced4068fd842f445c84bdf2b67e6c4207a496d462a5c5dfb",
+    "records": 1200
+  },
+  {
+    "file": "pool/personas_train_50.json",
+    "sha256": "57825e62fd2fb2c55cd7f649824c8a510cbe670a9ca0d94d01c65097aee60e87",
+    "records": 50
+  },
+  {
+    "file": "pool/tasks_train_70.json",
+    "sha256": "2c847f0fe4cf6b299badbf90f1384f023d00459d63a6ddb422f750c3aa5604ed",
+    "records": 70
+  }
+]

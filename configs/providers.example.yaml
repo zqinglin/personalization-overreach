@@ -1,0 +1,19 @@
+# Copy to providers.yaml. Supply credentials through process environment.
+providers:
+  - name: gemini
+    kind: gemini
+    api_key_env: GEMINI_API_KEY
+    timeout: 90
+    retries: 8
+    pricing: {}  # Fill actual USD per million tokens before cost accounting.
+  - name: openai
+    kind: openai_compat
+    base_url: https://api.openai.com/v1
+    api_key_env: OPENAI_API_KEY
+    timeout: 90
+    retries: 8
+    pricing: {}
+roles:
+  judge_pilot:
+    provider: gemini
+    model: YOUR_JUDGE_MODEL_ID

@@ -1,0 +1,11 @@
+experiment: overreach
+personas: data/personas/personas_v02_50.json
+tasks: data/tasks/tasks_v3_open50.json
+n_personas: 50
+n_tasks: 50
+template: A
+modes: [NONE, IRR-only, REL-only, FULL, RAG, GATED]
+repeats: {NONE: 8, FULL: 8, IRR-only: 3, REL-only: 3, RAG: 3, GATED: 3}
+model: {kind: api, provider: gemini, temperature: 0.7}
+judge_role: judge_pilot
+workers: 24
